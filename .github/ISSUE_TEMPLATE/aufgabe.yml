@@ -1,0 +1,28 @@
+name: Fehlende Aufgabe
+description: Ein Datum oder Stichwort genügt für den Anfang.
+title: "[Fehlt] "
+body:
+  - type: markdown
+    attributes:
+      value: Öffentlich sichtbar. Bitte keine Namen, Portalbilder, Zugangsdaten oder privaten Dateien einfügen.
+  - type: input
+    id: zeit
+    attributes:
+      label: Datum oder Zeitraum
+      placeholder: z. B. Ende Oktober
+  - type: textarea
+    id: aufgabe
+    attributes:
+      label: Welche Aufgabe fehlt?
+      description: Beschreibe Thema und Teilaufgaben in eigenen Worten. Was ist noch unsicher?
+    validations:
+      required: true
+  - type: dropdown
+    id: quelle
+    attributes:
+      label: Woher stammt der Hinweis?
+      options:
+        - Eigene Unterlagen
+        - Unterrichtseintrag
+        - Erinnerung, bitte prüfen
+        - Sonstiges

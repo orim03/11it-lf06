@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Die 11 IT sammelt Übungen, Themen und offene Fragen aus dem Lernfeld 06. Stelle deine persönliche Checkliste zusammen.">
+  <title>Aufgabenmappe · 11 IT · LF 06</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/svg+xml" href="mark.svg">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M6 18 18 6M6 6h12v12"/></symbol>
+    <symbol id="chat" viewBox="0 0 24 24"><path d="M21 13a5 5 0 0 1-5 5H9l-6 4V8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5Z"/><path d="M8 9h8m-8 4h5"/></symbol>
+    <symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6zM17 11.5h1"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M3 19V5a1 1 0 0 1 1-1h6l3 3h7a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1ZM3 10h18"/></symbol>
+  </svg>
+  <header><nav class="wrap">
+    <a class="brand" href="./"><img src="mark.svg" alt="" width="36" height="36">11 IT <span>/</span> LF 06</a>
+    <a class="talk" href="https://github.com/orim03/11it-lf06/issues/1"><svg><use href="#chat"/></svg>Kommentare</a>
+    <a class="contribute" href="https://github.com/orim03/11it-lf06/blob/main/CONTRIBUTING.md">Mitmachen <svg><use href="#arrow"/></svg></a>
+  </nav></header>
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <div class="eyebrow">Schuljahr 2026/27 <i></i> 1. Halbjahr</div>
+        <h1>Aufgabenmappe<span>.</span></h1>
+        <p>Was habt ihr in Lernfeld 06 bearbeitet? Vergleiche die Sammlung mit deinen Unterlagen und hake ab, was du schon hast.</p>
+        <div class="progress"><div><strong id="score" aria-live="polite">Dein Fortschritt</strong><span id="percent"></span></div>
+        <progress value="0" max="1" aria-label="Dein Fortschritt"></progress>
+        <small id="save">Deine Häkchen bleiben auf diesem Gerät im aktuellen Browser.</small></div>
+      </div>
+      <img class="art" src="mappe.svg" alt="">
+    </section>
+    <div class="deadline"><strong>Abgabe am Mittwoch</strong><span>Alle eigenen Aufgaben in eine ZIP-Datei packen und per E-Mail an die Lehrkraft senden.</span></div>
+    <section aria-label="Checkliste">
+      <div class="tools">
+        <label class="search"><svg><use href="#search"/></svg><input type="search" id="searchbox" placeholder="Aufgaben suchen …" aria-label="Aufgaben suchen"></label>
+        <label class="topic"><select id="group" aria-label="Themenbereich"><option value="">Alle Themen</option></select><svg><use href="#down"/></svg></label>
+        <button id="printBtn"><svg><use href="#print"/></svg>Liste drucken</button>
+      </div>
+      <div class="tabs" role="group" aria-label="Liste filtern">
+        <button data-filter="all" aria-pressed="true">Alle <b></b></button>
+        <button data-filter="todo" aria-pressed="false">Fehlt mir <b></b></button>
+        <button data-filter="done" aria-pressed="false">Erledigt <b></b></button>
+        <button data-filter="question" aria-pressed="false">Zu klären <b></b></button>
+      </div>
+      <div id="list"><p>Einträge werden geladen …</p></div>
+      <noscript>Die Checkliste braucht JavaScript. <a href="https://github.com/orim03/11it-lf06/tree/main/aufgaben">Alle Ordner auf GitHub ansehen</a></noscript>
+    </section>
+    <aside><div><h2>Fehlt eine Aufgabe?</h2><p>Auch ein Datum oder ein Stichwort hilft der Klasse weiter.</p></div>
+      <a class="contribute" href="https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml">Aufgabe melden <svg><use href="#arrow"/></svg></a>
+    </aside>
+    <footer><p>Sammlung der 11 IT · Stand der Kursmappe vom 16.12.2026<br>Einträge mit „Zu klären“ bitte mit der Klasse abgleichen. Dateien im Repo einzeln hochladen. Für die Abgabe eine eigene ZIP erstellen.</p>
+    <a href="https://github.com/orim03/11it-lf06">GitHub-Repo <svg><use href="#arrow"/></svg></a></footer>
+  </main>
+</body>
+</html>

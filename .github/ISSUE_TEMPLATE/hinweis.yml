@@ -1,0 +1,19 @@
+name: Anmerkung oder Korrektur
+description: Eine Aufgabe genauer beschreiben oder einen Fehler melden.
+title: "[LF-XX] "
+body:
+  - type: markdown
+    attributes:
+      value: Lass die Kennung im Titel stehen. Alle Angaben sind öffentlich. Keine persönlichen Daten, Originalblätter oder Logins.
+  - type: textarea
+    id: hinweis
+    attributes:
+      label: Was möchtest du ergänzen oder korrigieren?
+      description: Beschreibe die Änderung in eigenen Worten. Nenne bei Bedarf Datum und Teilaufgabe.
+    validations:
+      required: true
+  - type: input
+    id: quelle
+    attributes:
+      label: Woran lässt sich das prüfen?
+      placeholder: z. B. eigene Mitschrift vom 02.09.

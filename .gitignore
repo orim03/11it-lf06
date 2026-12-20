@@ -1,0 +1,19 @@
+# Lokale und persönliche Unterlagen
+privat/
+abgabe/
+.env*
+*.key
+*.pem
+*.pfx
+*.log
+*.zip
+*.7z
+*.rar
+*.bak
+*.tmp
+~$*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/

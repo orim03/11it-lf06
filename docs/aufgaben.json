@@ -1,0 +1,162 @@
+[
+  {
+    "id": "LF-01",
+    "date": "12.08.2026",
+    "group": "Darlehen",
+    "title": "Darlehensarten wiederholen",
+    "kind": "Thema",
+    "open": true,
+    "slug": "darlehensarten",
+    "note": "Zur Wiederholung der Darlehensarten ist kein eigener Arbeitsauftrag vermerkt. Gab es dazu ein separates Blatt?"
+  },
+  {
+    "id": "LF-02",
+    "date": "12.08.2026",
+    "group": "Darlehen",
+    "title": "Darlehensarten und Kreditsicherheiten",
+    "kind": "Übung",
+    "open": false,
+    "slug": "darlehenssicherung",
+    "note": "Suche die Übungen zu Darlehensarten und ihrer Absicherung. Welche Fälle oder Aufgabennummern habt ihr bearbeitet?"
+  },
+  {
+    "id": "LF-03",
+    "date": "19.08.2026",
+    "group": "Netzplantechnik",
+    "title": "Einstieg in die Netzplantechnik",
+    "kind": "Hausaufgabe",
+    "open": false,
+    "slug": "netzplan-einstieg",
+    "note": "Als Einstieg war eine digitale Pinnwand verlinkt. Prüfe, ob du dazu eine Übersicht oder Notizen angelegt hast."
+  },
+  {
+    "id": "LF-04",
+    "date": "19.08.2026",
+    "group": "Netzplantechnik",
+    "title": "Netzplan und Vorgangsknoten",
+    "kind": "Abgabe",
+    "open": false,
+    "slug": "netzplan-knoten",
+    "note": "Zur Übung gab es ein Aufgabenblatt und eine Knotenübersicht. Gleiche deine Unterlagen mit der ersten Netzplan-Abgabe vom 19. August ab."
+  },
+  {
+    "id": "LF-05",
+    "date": "26.08.2026",
+    "group": "Netzplantechnik",
+    "title": "Projektplanung mit Netzplan · Block 1",
+    "kind": "Abgabe",
+    "open": false,
+    "slug": "netzplan-block-1",
+    "note": "Zur Übung gehörte ein interaktives Arbeitsblatt. Die damalige Abgabe lief vom 26. August bis zum 2. September. Prüfe deine gespeicherten Ergebnisse."
+  },
+  {
+    "id": "LF-06",
+    "date": "02.09.2026",
+    "group": "Netzplantechnik",
+    "title": "Weitere Netzplanübungen",
+    "kind": "Übung",
+    "open": true,
+    "slug": "netzplan-fortsetzung",
+    "note": "War dies die Fortsetzung von Block 1 oder eine zusätzliche Übung? Vergleicht eure Aufzeichnungen, bevor ihr denselben Netzplan zweimal einordnet."
+  },
+  {
+    "id": "LF-07",
+    "date": "16.09.2026",
+    "group": "Projektkosten",
+    "title": "Kosten im IT-Betrieb",
+    "kind": "Thema",
+    "open": true,
+    "slug": "it-betrieb",
+    "note": "Im Kurs gab es Material zu Projektkosten. Welche Kostenarten oder Rechenbeispiele habt ihr dazu festgehalten?"
+  },
+  {
+    "id": "LF-08",
+    "date": "23.09.2026",
+    "group": "Projektkosten",
+    "title": "Ein Angebot kalkulieren",
+    "kind": "Thema",
+    "open": true,
+    "slug": "angebotskalkulation",
+    "note": "Für den zweiten Teil zu Projektkosten war eine Unterlage zur Angebotskalkulation hinterlegt. Gab es dafür eine eigene Rechnung oder Tabelle?"
+  },
+  {
+    "id": "LF-09",
+    "date": "30.09.2026",
+    "group": "Projektkosten",
+    "title": "Projektkosten kalkulieren",
+    "kind": "Hausaufgabe",
+    "open": false,
+    "slug": "projektkalkulation",
+    "note": "Zur Kalkulation war ein Video verlinkt. Klärt, ob dazu ein Rechenweg, eine Zusammenfassung oder nur das Ansehen vorgesehen war."
+  },
+  {
+    "id": "LF-10",
+    "date": "28.10.2026",
+    "group": "Handelskalkulation",
+    "title": "Handelskalkulation üben",
+    "kind": "Übung",
+    "open": false,
+    "slug": "handel-uebungen",
+    "note": "Im Kurs lag ein Übungsblatt zur Kalkulation im Handel. Vergleicht die bearbeiteten Teilaufgaben und eure Rechenwege."
+  },
+  {
+    "id": "LF-11",
+    "date": "04.11.2026",
+    "group": "Handelskalkulation",
+    "title": "Kalkulationsschema im Handel",
+    "kind": "Thema",
+    "open": true,
+    "slug": "handel-schema",
+    "note": "Für diesen Termin ist eine Übersicht zur Kalkulation hinterlegt. Prüft, ob ihr das vorherige Blatt fortgesetzt oder ein neues Schema erstellt habt."
+  },
+  {
+    "id": "LF-12",
+    "date": "11.11.2026",
+    "group": "Handelskalkulation",
+    "title": "Kalkulationsschema anwenden",
+    "kind": "Übung",
+    "open": false,
+    "slug": "handel-anwendung",
+    "note": "Zur Übersicht kam eine Übung hinzu. Welche Rechnungen gehören zu diesem Termin und welche zum Oktoberblatt?"
+  },
+  {
+    "id": "LF-13",
+    "date": "25.11.2026",
+    "group": "Qualität & Gesellschaft",
+    "title": "NVIDIA und der Einfluss einzelner Personen",
+    "kind": "Hausaufgabe",
+    "open": false,
+    "slug": "nvidia",
+    "note": "Im Zusammenhang mit Qualitätsmanagement ging es um NVIDIA. Beurteile in eigenen Worten, wie viel Einfluss einzelne Personen auf Unternehmen und Aktienkurse haben sollten."
+  },
+  {
+    "id": "LF-14",
+    "date": "02.12.2026",
+    "group": "Qualität & Gesellschaft",
+    "title": "Qualität verstehen · QM-Block 1",
+    "kind": "Material",
+    "open": true,
+    "slug": "qualitaet",
+    "note": "Der erste Block behandelt den Qualitätsbegriff. Ordne deine Bearbeitung hier ein. Der Block taucht am 16. Dezember erneut als Material auf."
+  },
+  {
+    "id": "LF-15",
+    "date": "09.12.2026",
+    "group": "Qualität & Gesellschaft",
+    "title": "Was macht eine Gesellschaft lebenswert?",
+    "kind": "Thema",
+    "open": true,
+    "slug": "gesellschaft",
+    "note": "Der Gesprächsanlass steht in der Kursmappe. Ob es eine schriftliche Aufgabe dazu gab, ist offen."
+  },
+  {
+    "id": "LF-16",
+    "date": "16.12.2026",
+    "group": "Qualität & Gesellschaft",
+    "title": "Fehler erkennen und beheben · QM-Block 2",
+    "kind": "Material",
+    "open": true,
+    "slug": "fehler",
+    "note": "Im zweiten Block geht es um die systematische Fehlersuche und um Maßnahmen zur Behebung. Welche Teilaufgaben habt ihr bis zum Ende der Stunde bearbeitet?"
+  }
+]
