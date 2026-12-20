@@ -38,6 +38,27 @@ function link(text, path) {
   return a;
 }
 
+// Only link to GitHub issue numbers. Never embed unreviewed content or attachments.
+let contributions = [];
+function showContributions() {
+  const proposals = contributions.filter(i => i.title.startsWith('[Fehlt]') && i.state === 'open');
+  $('#proposals').textContent = 'Neue Aufgaben' + (proposals.length ? ' (' + proposals.length + ')' : '');
+  for (const container of list.querySelectorAll('[data-posts]')) {
+    const matches = contributions.filter(i => i.title.startsWith('[' + container.dataset.posts + ']'));
+    container.replaceChildren(...matches.slice(0, 5).map(i =>
+      link('Beitrag #' + i.number, '/issues/' + i.number)));
+  }
+}
+
+async function loadContributions() {
+  const response = await fetch('https://api.github.com/repos/orim03/11it-lf06/issues?state=all&sort=updated&per_page=100',
+    {credentials: 'omit', referrerPolicy: 'no-referrer'});
+  if (!response.ok) return;
+  const data = await response.json();
+  contributions = data.filter(i => !i.pull_request && Number.isSafeInteger(i.number) && typeof i.title === 'string');
+  showContributions();
+}
+
 function row(t) {
   const el = build('article');
   el.id = t.id;
@@ -72,7 +93,17 @@ function row(t) {
     const boxes = list.querySelectorAll('input');
     (boxes[index] || boxes[index - 1] || $('[aria-pressed=true]')).focus({preventScroll:true});
   };
-  detail.append(build('p', t.id + ' · ' + t.note));
+  const share = build('div', '', 'share');
+  const submit = link('Lösung teilen', '/issues/new?template=loesung.yml&title=' +
+    encodeURIComponent('[' + t.id + '] Lösung · ' + t.title));
+  submit.className = 'contribute';
+  const posts = build('div', '', 'posts');
+  posts.dataset.posts = t.id;
+  share.append(submit,
+    link('Beiträge ansehen', '/issues?q=is%3Aissue+%22' + t.id + '%22+in%3Atitle'),
+    build('small', 'Mit GitHub-Konto schreiben oder eine Datei anhängen. Alles ist öffentlich. Bitte vorher Namen und persönliche Daten entfernen.'),
+    posts);
+  detail.append(share, build('p', t.id + ' · ' + t.note));
   if (t.steps) {
     const steps = build('ul');
     for (const [label, body] of t.steps) {
@@ -94,8 +125,7 @@ function row(t) {
   }
   detail.append(
     link('Aufgabenordner', '/tree/main/aufgaben/' + t.id + '-' + t.slug),
-    link('Hinweise lesen', '/issues?q=is%3Aissue+' + t.id + '+in%3Atitle'),
-    link('Hinweis geben', '/issues/new?template=hinweis.yml&title=%5B' + t.id + '%5D%20'));
+    link('Hinweis geben', '/issues/new?template=hinweis.yml&title=%5B' + t.id + '%5D%20Hinweis'));
   el.append(box, toggle, detail);
   return el;
 }
@@ -134,6 +164,7 @@ function render() {
     list.append(build('p', 'Keine passenden Einträge.', 'help'), reset);
   }
   $('#printBtn').disabled = !list.querySelector('article');
+  showContributions();
 }
 
 function jump() {
@@ -143,7 +174,7 @@ function jump() {
   search.value = group.value = '';
   openRows.add(t.id);
   render();
-  document.getElementById(t.id).scrollIntoView({block:'center'});
+  document.getElementById(t.id).scrollIntoView({block:'start'});
 }
 
 async function start() {
@@ -157,6 +188,11 @@ async function start() {
   window.addEventListener('hashchange', jump);
   render();
   jump();
+  // The checklist and direct GitHub links work even if the public API is unavailable.
+  loadContributions().catch(() => {});
+  window.addEventListener('pageshow', event => {
+    if (event.persisted) loadContributions().catch(() => {});
+  });
 }
 start().catch(() => list.replaceChildren(build('p', 'Die Liste konnte nicht geladen werden.'),
   link('Aufgaben auf GitHub ansehen', '/tree/main/aufgaben')));

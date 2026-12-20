@@ -30,6 +30,6 @@ Im interaktiven Blatt soll ein Team 42 IT-Arbeitsplätze in 16 statt 20 Arbeitst
 
 ## Beiträge
 
-Lade Aufgaben, Notizen, Rechenwege und Lösungen als einzelne, anonymisierte Dateien hoch. Verwende nur Material, das du veröffentlichen darfst. Die persönliche ZIP für Mittwoch verschickst du per E-Mail an die Lehrkraft.
+[**Lösung teilen**](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-05%5D%20L%C3%B6sung%20%C2%B7%20Projektplanung%20mit%20Netzplan%20%C2%B7%20Block%201) · [Beiträge ansehen](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+%22LF-05%22+in%3Atitle) · [Kurzanleitung](../../CONTRIBUTING.md) · [Zur Checkliste](https://orim03.github.io/11it-lf06/?v=3#LF-05)
 
-[Hinweise zu LF-05 suchen](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+LF-05+in%3Atitle) · [Anmerkung schreiben](https://github.com/orim03/11it-lf06/issues/new?template=hinweis.yml&title=%5BLF-05%5D%20) · [Mitmachen](../../CONTRIBUTING.md) · [Zur Checkliste](https://orim03.github.io/11it-lf06/#LF-05)
+Lass den Titel stehen, schreibe deinen Beitrag oder hänge eine einzelne Datei an und klicke auf **Create**. Alles ist öffentlich. Entferne vorher persönliche Daten. Die persönliche ZIP für Mittwoch geht per E-Mail an die Lehrkraft.

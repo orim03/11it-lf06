@@ -1,10 +1,26 @@
 # Mitmachen in der 11 IT
 
-## Eine Lücke melden
+**Zum Mitmachen genügt ein GitHub-Konto.** Lesen geht ohne Anmeldung. Alle Beiträge und Anhänge sind öffentlich. Entferne persönliche Daten, bevor du eine Datei auswählst.
 
-Suche in den [Issues](https://github.com/orim03/11it-lf06/issues) nach dem Thema oder der Kennung. Kommentiere einen passenden Eintrag. Alternativ kannst du [eine fehlende Aufgabe melden](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml) oder [eine Korrektur vorschlagen](https://github.com/orim03/11it-lf06/issues/new?template=hinweis.yml). Auch eine unsichere Erinnerung hilft, wenn du sie als solche kennzeichnest.
+## Eine Lösung teilen
 
-## Dateien ohne Git-Kenntnisse hochladen
+1. Öffne die [Aufgabenmappe](https://orim03.github.io/11it-lf06/?v=3), tippe auf die passende Aufgabe und dann auf **Lösung teilen**.
+2. Melde dich bei GitHub an. Lass den vorgeschlagenen Titel mit der Kennung stehen. Schreibe deinen Rechenweg ins große Feld oder hänge dort eine einzelne Datei an. Am PC kannst du sie auch direkt ins Feld ziehen.
+3. Warte, bis die Datei als Link erscheint. Wähle **Create** oder **Create issue**. Fertig!
+
+Beispiel für Aufgabe 10a – [Formular zur Handelskalkulation öffnen](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-10%5D%20L%C3%B6sung%20%C2%B7%20Handelskalkulation). Schreib dazu, dass du Teil a bearbeitet hast.
+
+## Eine fehlende Aufgabe ergänzen
+
+Klicke auf [Aufgabe ergänzen](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml). Lass „[Fehlt]“ im Titel stehen und ergänze möglichst das Thema. Beschreibe die Aufgabe oder hänge eine eigene Datei an. Sende den Beitrag mit **Create** ab.
+
+## Wo finde ich die Beiträge?
+
+Unter **Beiträge ansehen** findest du die öffentlichen GitHub-Beiträge zur jeweiligen Aufgabe. Öffne einen Beitrag, um die Datei zu sehen oder einen Kommentar zu schreiben. Die Website verlinkt aktuelle Beiträge nach dem Neuladen. Über [alle Beiträge](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+sort%3Aupdated-desc) findest du auch ältere Einträge.
+
+[Neue Aufgaben](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+is%3Aopen+Fehlt+in%3Atitle) werden zuerst als Vorschläge gesammelt. Die Repo-Pflege übernimmt geprüfte Aufgaben in die Checkliste und gegebenenfalls Dateien in die Ordner. Dafür braucht ihr selbst keine weiteren Schritte.
+
+## Optional für GitHub-Erfahrene – direkt zum Ordner beitragen
 
 1. Melde dich auf GitHub an und erstelle über **Fork → Create fork** eine eigene Kopie des Repos. Hast du schon eine Kopie, aktualisiere sie zuerst über **Sync fork**.
 2. Öffne in deiner Kopie den passenden Ordner unter `aufgaben/`. Die Kennung steht in der [Übersicht](README.md).
