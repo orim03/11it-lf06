@@ -1,39 +1,26 @@
-# Aufgaben und Lösungen am Handy oder Laptop
+# Mitmachen ohne Anmeldung
 
-Öffne die [Aufgabenliste](https://orim03.github.io/11it-lf06/?v=4). Lesen geht ohne Anmeldung. **Zum Schreiben reicht ein GitHub-Konto.** Du brauchst weder Git noch eine Kopie des Repos.
+Öffne die [Aufgabenmappe](https://orim03.github.io/11it-lf06/?v=5) im Browser. Es ist kein Konto erforderlich.
 
-- **Lösung ansehen** – Tippe auf die Zahl der Lösungen. „Mit Lösung“ filtert die Liste. Über den Link beim Beitrag findest du Anhänge und Kommentare.
-- **Lösung teilen** – Tippe in der Zeile auf „Lösung teilen“. Lass den Titel stehen, schreibe deinen Text oder hänge eine Datei im großen Feld an. Warte, bis der Upload fertig ist. Wähle „Create“ oder „Create issue“.
-- **Aufgabe ergänzen** – Tippe ganz oben auf „Aufgabe ergänzen“. Lass „[Fehlt]“ vor dem Thema stehen. Schreibe den Auftrag und möglichst das Datum dazu oder hänge eine eigene Datei an. Nach dem Absenden steht der Eintrag unter „Aus der Klasse“.
-- **Bearbeiten** – Wähle Titel, Beschreibung oder Teilaufgabe. Ändere den Text im verlinkten GitHub-Formular und lass den Titel des Beitrags unverändert. Der Vorschlag ist öffentlich bei der Aufgabe verlinkt. Die Repo-Pflege entscheidet über die Übernahme.
-- **Quelle prüfen** – Tippe auf den Aufgabentitel. Unter „Quelle“ steht, wo du den Eintrag in der Kursmappe findest. Melde dich vor dem Öffnen im Schulportal an. Für Klassenbeiträge ist der ursprüngliche GitHub-Beitrag die Quelle.
+- **Aufgabe ergänzen** – Titel eingeben, den Auftrag beschreiben oder eine Datei anhängen. Nenne möglichst Datum und Quelle.
+- **Lösung teilen** – Bei der passenden Aufgabe Text schreiben oder eine Datei auswählen und auf „Veröffentlichen“ tippen.
+- **Lösungen ansehen** – Auf die Zahl der Lösungen tippen. „Mit Lösung“ filtert die Liste. Anhänge sind ungeprüft. Öffne nur Dateien, denen du vertraust.
+- **Kommentieren** – Aufgabe öffnen und unter den Lösungen eine Frage oder Ergänzung senden.
+- **Bearbeiten** – Titel, Beschreibung oder Teilaufgabe auswählen. Korrigiere den Text und veröffentliche ihn. Der letzte Beitrag zu diesem Feld gilt. Bei der Quelle findest du die früheren Texte.
+- **Aktualisieren** – Lädt Einträge anderer Geräte. „Letzte Beiträge“ führt direkt zur passenden Aufgabe. Deine Häkchen bleiben auf diesem Gerät.
 
-„Aktualisieren“ lädt die offenen Beiträge neu. Die Website zeigt Textvorschauen. Anhänge bleiben auf GitHub. Zeigt die Website einen Ladefehler, findest du [alle Beiträge auch hier](https://github.com/orim03/11it-lf06/issues). Deine Häkchen bleiben auf diesem Gerät und sind nur für dich.
+**Alles wird sofort öffentlich.** Prüfe vor dem Hochladen Dateiname, Inhalt und Metadaten. Keine Namen, privaten Links, Portalbilder, Zugangsdaten, Noten oder Abgabe-ZIPs. Erlaubt sind PDF, JPG, PNG, TXT, DOCX, XLSX und PPTX bis 8 MB je Beitrag. Deine persönliche Abgabe sendest du separat an die Lehrkraft.
 
-**Alles Geteilte ist öffentlich.** Prüfe Dateien schon vor dem Anhängen. Keine persönlichen Daten, privaten Links, Portalbilder oder vollständigen Abgabe-ZIPs hochladen.
+## Für die Repo-Pflege
 
-## Optional für GitHub-Erfahrene – direkt zum Ordner beitragen
+Die Kursfassung bleibt in `docs/aufgaben.json`. Öffentliche Beiträge sind getrennt in D1 und Anhänge in R2 beim Sites-Projekt „11 IT · Beiträge für Lernfeld 06“ gespeichert. Die öffentliche Oberfläche gewährt keine Schreibrechte an GitHub und erlaubt kein Löschen. Ältere GitHub-Beiträge bleiben verknüpft.
 
-1. Melde dich auf GitHub an und erstelle über **Fork → Create fork** eine eigene Kopie des Repos. Hast du schon eine Kopie, aktualisiere sie zuerst über **Sync fork**.
-2. Öffne in deiner Kopie den passenden Ordner unter `aufgaben/`. Die Kennung steht in der [Übersicht](README.md).
-3. Wähle **Add file → Upload files**. Lade Aufgabenbeschreibung, Notizen, Rechnung, Code oder Lösung jeweils einzeln hoch. Prüfe vor dem Upload die Hinweise unten.
-4. Gib eine kurze Beschreibung ein und speichere über **Commit changes**. Wähle anschließend **Contribute → Open pull request**. Als Ziel sollte `orim03/11it-lf06` mit Branch `main` stehen.
-5. Prüfe unter **Files changed** deine Dateien und erstelle den Pull Request. Nach der Prüfung kann er in die gemeinsame Sammlung übernommen werden.
+Um Beiträge auszublenden, übernimmt der Repo-Inhaber die Nummern aus „Letzte Beiträge“ als Zahlen in [moderation.json](moderation.json), zum Beispiel `[12, 27]`. Nach der Übernahme in main und Aktualisierung des GitHub-Caches kann die Liste mit folgendem Aufruf angewandt werden.
 
-Wenn der Ordner fehlt, nutze „Aufgabe ergänzen“. Beim Ergänzen einer bestehenden Aufgabe reicht eine Datei im richtigen Ordner. Eigene Varianten bleiben nebeneinander erhalten, etwa `rechnung-handelskalkulation-02.xlsx` oder `loesung-netzplan-variante-b.pdf`. Verwende keine Personennamen im Dateinamen.
+```powershell
+Invoke-RestMethod -Method Post -Uri 'https://lf06-11it-beitraege.mysticstork64.chatgpt.site/api/board/moderate'
+```
 
-## Vor dem Veröffentlichen
+Der Dienst verwendet nur die Liste aus dem Hauptzweig. Das Ausblenden sperrt auch den jeweiligen Download. Eine ausgeblendete Aufgabe verbirgt zugehörige Beiträge. Die Daten bleiben gespeichert. Das Entfernen der Nummer aus der Liste allein macht den Schritt nicht rückgängig. Bei veröffentlichten persönlichen Daten muss die Betreiberin oder der Betreiber auch die gespeicherten Inhalte entfernen.
 
-- Prüfe, ob du den Inhalt öffentlich teilen darfst. Beschreibe fremde Aufgaben in eigenen Worten. Teile Originalmaterial nur mit Freigabe zur öffentlichen Weitergabe.
-- Entferne Namen, Noten, E-Mail-Adressen, persönliche Daten, Portalbilder, Zugangsdaten und private Links. Prüfe bei Office-Dateien und PDFs auch Autor, Kommentare, Änderungsverlauf, ausgeblendete Tabellen und eingebettete Dateien. Verwende keine Dateien mit Makros.
-- Dein GitHub-Profil und deine Commit-Angaben sind sichtbar. Nutze bei Bedarf die private GitHub-Noreply-Adresse. Schon ein Fork, ein Issue oder ein Pull Request kann öffentlich sein.
-- Kennzeichne Quellen, KI-Hilfe und ungesicherte Annahmen. Prüfe Rechnungen und erkläre, was die Datei enthält.
-- ZIP-Archive für die persönliche Abgabe bleiben lokal. Am Mittwoch sendet jede Person ihre eigene ZIP per E-Mail an die Lehrkraft.
-
-## Für die Pflege der Liste
-
-Als `orim03` kannst du über „Bearbeiten“ eine geprüfte Textfassung veröffentlichen. Übernimm dafür den gewünschten Text in das passende Feld und sende ihn mit unverändertem Beitragstitel ab. Die Website zeigt pro Feld den zuletzt aktualisierten offenen Änderungsbeitrag von `orim03`. Schließt du ihn, wird die vorige offene Fassung oder der Originaltext sichtbar. Die Kursquelle bleibt nachvollziehbar. Änderungen anderer Personen erscheinen als Vorschläge.
-
-Die Anzeige der Klasse nutzt offene GitHub-Issues. Lass Aufgaben und Lösungen offen, solange sie sichtbar sein sollen. Wird eine Klassenaufgabe dauerhaft übernommen, verknüpfe vorhandene Lösungen über die neue Kennung und prüfe sie, bevor du den Vorschlag schließt.
-
-Die Website liest [docs/aufgaben.json](docs/aufgaben.json). Neue Einträge benötigen eine neue, dauerhafte Kennung und einen Ordner mit README. Ergänze die Tabelle auf der Startseite des Repos und prüfe die Änderungen gemäß [AGENTS.md](AGENTS.md).
+Für dauerhafte Ergänzungen in der Kursfassung gelten die [Hinweise für KI-Agenten](AGENTS.md).

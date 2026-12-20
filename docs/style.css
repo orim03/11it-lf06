@@ -105,7 +105,26 @@ dialog::backdrop{background:#123a3080}
 dialog p{margin:12px 0 18px;font-size:15px}
 dialog label{font-weight:600}
 dialog select{margin-top:6px;appearance:auto;padding:0 8px}
-#before{padding:12px;background:var(--cream);border-radius:8px;max-height:24vh;overflow:auto;overflow-wrap:anywhere}
+dialog{max-width:min(550px,94vw);max-height:94dvh;overflow-wrap:anywhere}
+dialog h2{min-height:36px}
+dialog input,dialog textarea{display:block;width:100%;margin:5px 0 12px;border:1px solid #cad6ce;border-radius:8px;padding:10px;font:inherit;color:inherit;resize:vertical}
+dialog input[type=file]{font-size:14px;background:#f8f8f2;margin-bottom:4px}
+dialog input::file-selector-button{padding:8px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+dialog .warning{background:#fff3de;border-radius:8px;padding:10px;font-size:14px}
+#publish{width:100%;font-size:16px}
+button:disabled{opacity:.6;cursor:wait}
+#error{color:#982309}
+#error:empty{display:none}
+#historyBody button{display:block;margin:10px 0;width:100%;height:auto;padding:12px;text-align:left;overflow-wrap:anywhere}
+#notice:not(:empty){position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 20px;max-width:95vw;border-radius:12px}
+.solutions button{margin:12px 0;height:40px}
+.solution small,.source details small{display:block;margin:6px 0}
+.source details{margin-top:12px}
+.source summary{cursor:pointer;font-weight:600}
+.detail p{white-space:pre-wrap}
+.community button{font-weight:600}
+.newTask{border:0}
+@media(max-height:700px){dialog{padding:14px}dialog p{margin:6px 0}dialog textarea{max-height:17vh}}
 .help{margin:22px 0 12px}
 aside,footer{margin-top:32px;justify-content:space-between;gap:18px}
 aside{padding:26px 28px;background:#f8ecd5;border-radius:15px}

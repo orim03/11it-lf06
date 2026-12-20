@@ -1,8 +1,8 @@
 # 11 IT · Lernfeld 06
 
-[**Aufgabenmappe öffnen**](https://orim03.github.io/11it-lf06/?v=4) · [Aufgabe ergänzen](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml) · [Alle Beiträge](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+sort%3Aupdated-desc) · [Kurzanleitung](CONTRIBUTING.md)
+[**Aufgabenmappe öffnen**](https://orim03.github.io/11it-lf06/?v=5) · [Kurzanleitung](CONTRIBUTING.md)
 
-**Direkt in der Liste** siehst du die Zahl der Lösungen. Tippe auf „Lösung teilen“ für eine eigene Datei oder einen Text. „Aufgabe ergänzen“ legt eine neue Aufgabe unter „Aus der Klasse“ an. „Bearbeiten“ öffnet die Auswahl für einen Änderungsvorschlag. Die Beiträge laufen über GitHub und sind öffentlich. Ein GitHub-Konto genügt.
+Beiträge brauchen **kein Konto und keinen Code**. Klicke in der Liste auf „Aufgabe ergänzen“, „Lösung teilen“ oder „Bearbeiten“. Kommentare findest du beim Aufklappen der Aufgabe. Jeder im Internet kann veröffentlichen und Aufgabentexte ändern. Teile nur freigegebene Inhalte ohne persönliche Daten.
 
 Bei den 16 aus dem Unterricht zusammengefassten Einträgen steht die Quelle mit Datum und Fundstelle. Der Link zur Kursmappe setzt die Anmeldung im Schulportal voraus.
 
@@ -40,8 +40,8 @@ Die Kursmappe vom 12. August bis 16. Dezember 2026 enthält neben Übungen auch 
 | LF-15 | 09.12.2026 | [Was macht eine Gesellschaft lebenswert?](aufgaben/LF-15-gesellschaft/) | Thema · Zu klären |
 | LF-16 | 16.12.2026 | [Fehler erkennen und beheben · QM-Block 2](aufgaben/LF-16-fehler/) | Übung |
 
-## Wie ergänze ich etwas?
+## Wo liegen die Beiträge?
 
-Für eine kurze Anmerkung genügt ein [Kommentar](https://github.com/orim03/11it-lf06/issues/1). Nenne die Kennung oder den Termin. Für einzelne Dateien nutze die [Anleitung zum Hochladen](CONTRIBUTING.md). KI-Agenten finden ihre Anleitung in [AGENTS.md](AGENTS.md).
+GitHub enthält die Kursfassung und den Website-Code. Offene Beiträge und Dateien speichert der angebundene Dienst von ChatGPT Sites separat. „Letzte Beiträge“ zeigt die neuen Einträge. Wer eine Aufgabe bearbeitet, ändert die öffentliche Anzeige. Frühere Texte bleiben bei der Aufgabe nachvollziehbar.
 
-**Alles ist öffentlich**, auch Kommentare und die Versionsgeschichte. Teile nur freigegebene Inhalte ohne persönliche Daten. Die Website ist frei lesbar. Für Kommentare und Beiträge auf GitHub brauchst du ein GitHub-Konto.
+[Hinweise für die Repo-Pflege](CONTRIBUTING.md) · [KI-Agenten](AGENTS.md)

@@ -65,4 +65,30 @@ function collectTasks(original, issues) {
   return tasks;
 }
 
-if (typeof module !== 'undefined') module.exports = { collectTasks, editableFields };
+function withGuestPosts(base, posts) {
+  const map = new Map(base.map(t => [t.id, {...t, comments:[], changes:[]}]));
+  for (const p of posts) {
+    if (p.kind === 'task') {
+      const id = 'A-' + p.id;
+      map.set(id, {id, guest:p, group:'Aus der Klasse', title:p.label, note:p.body,
+        date:new Date(p.created).toLocaleDateString('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'Europe/Berlin'}),
+        kind:'Aufgabe', open:false, solutions:[], comments:[], changes:[], proposals:[], revisions:[]});
+      continue;
+    }
+    const task = map.get(p.target);
+    if (!task) continue;
+    if (p.kind === 'solution') task.solutions.unshift({guest:p});
+    if (p.kind === 'comment') task.comments.unshift(p);
+    if (p.kind === 'edit') {
+      const previous = editableFields(task).find(([name]) => name === p.label);
+      if (!previous) continue;
+      task.changes.unshift({...p, before:previous[1]});
+      if (p.label === 'Titel') task.title = p.body;
+      else if (p.label === 'Beschreibung') task.note = p.body;
+      else task.steps[Number(p.label.slice(5))-1][1] = p.body;
+    }
+  }
+  return [...map.values()].sort((a,b) => Number(!!(b.guest || b.issue)) - Number(!!(a.guest || a.issue)));
+}
+
+if (typeof module !== 'undefined') module.exports = { collectTasks, editableFields, withGuestPosts };
