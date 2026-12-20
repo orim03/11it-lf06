@@ -147,7 +147,7 @@ function jump() {
 }
 
 async function start() {
-  const res = await fetch('aufgaben.json');
+  const res = await fetch('aufgaben.json?v=2', {cache: 'no-cache'});
   if (!res.ok) throw Error('Daten fehlen');
   tasks = await res.json();
   for (const name of new Set(tasks.map(t => t.group))) group.add(new Option(name, name));
