@@ -12,6 +12,6 @@ Melde dich bei Bedarf zuerst im Schulportal an. Öffne unter „mein Unterricht�
 
 ## Beiträge
 
-[**Lösung teilen**](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-09%5D%20L%C3%B6sung%20%C2%B7%20Projektkosten%20kalkulieren) · [Beiträge ansehen](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+%22LF-09%22+in%3Atitle) · [Kurzanleitung](../../CONTRIBUTING.md) · [Zur Checkliste](https://orim03.github.io/11it-lf06/?v=3#LF-09)
+[**Aufgabe öffnen und Lösung teilen**](https://orim03.github.io/11it-lf06/?v=5#LF-09) · [Kurzanleitung](../../CONTRIBUTING.md)
 
-Lass den Titel stehen, schreibe deinen Beitrag oder hänge eine einzelne Datei an und klicke auf **Create**. Alles ist öffentlich. Entferne vorher persönliche Daten. Die persönliche ZIP für Mittwoch geht per E-Mail an die Lehrkraft.
+Tippe in der Liste auf „Lösung teilen“ oder „Bearbeiten“. Du kannst auch direkt kommentieren. Alle Beiträge und Dateien sind ohne Anmeldung öffentlich sichtbar. Entferne persönliche Daten vor dem Veröffentlichen.

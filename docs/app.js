@@ -41,62 +41,54 @@ function link(text, path) {
 let original = [];
 let synced = false;
 
+function applyPosts() {
+  const prev = group.value;
+  tasks = withGuestPosts(collectTasks(original,githubIssues),posts);
+  group.replaceChildren(new Option('Alle Themen', ''));
+  for (const name of new Set(tasks.map(t => t.group))) group.add(new Option(name,name));
+  if (tasks.some(t=>t.group===prev)) group.value=prev;
+  render();
+}
+
 async function refresh() {
   const button = $('#refresh');
   if (button.disabled) return;
   button.disabled = true;
   $('#sync').textContent = 'Klassenbeiträge werden geladen …';
+  const options = {credentials:'omit', referrerPolicy:'no-referrer', cache:'no-store', signal:AbortSignal.timeout(15000)};
   try {
-    const issues = [];
-    let page = 1;
-    while (true) {
-      const url = 'https://api.github.com/repos/orim03/11it-lf06/issues?state=open&per_page=100&sort=updated&page=' + page;
-      const response = await fetch(url, {credentials: 'omit', referrerPolicy: 'no-referrer',
-        cache: 'no-cache', signal: AbortSignal.timeout(12000)});
-      if (!response.ok) throw Error('GitHub');
-      const data = await response.json();
-      issues.push(...data);
-      if (data.length < 100) break;
-      page++;
-    }
-    const updated = collectTasks(original, issues);
-    updated.sort((a,b) => Number(!!b.issue) - Number(!!a.issue));
-    tasks = updated;
-    synced = true;
-    const prev = group.value;
-    group.replaceChildren(new Option('Alle Themen', ''));
-    for (const name of new Set(tasks.map(t => t.group))) group.add(new Option(name, name));
-    if (tasks.some(t => t.group === prev)) group.value = prev;
-    $('#sync').textContent = '';
-    const newTarget = location.hash.startsWith('#K-') && !document.getElementById(location.hash.slice(1));
-    render();
+    const response = await fetch(endpoint,options);
+    if (!response.ok) throw Error();
+    const data = await response.json();
+    if (!Array.isArray(data)) throw Error();
+    posts=data;
+    synced=true;
+    $('#sync').textContent='';
+    const newTarget = location.hash.startsWith('#A-') && !document.getElementById(location.hash.slice(1));
+    applyPosts();
     if (newTarget) jump();
   } catch {
-    $('#sync').textContent = 'Beiträge konnten nicht aktualisiert werden. Öffne „Alle Beiträge“ auf GitHub.';
+    $('#sync').textContent = 'Klassenbeiträge konnten nicht geladen werden. Bitte erneut aktualisieren.';
   } finally { button.disabled = false; }
 }
 
-function editTask(t) {
-  const fields = editableFields(t);
-  const picker = $('#field');
-  $('#editName').textContent = t.id + ' · ' + t.title;
-  picker.replaceChildren(...fields.map(([name, , label], i) => new Option(label || name, i)));
-  picker.value = '1';
-  picker.onchange = () => {
-    const [name, text] = fields[Number(picker.value)];
-    $('#before').textContent = text;
-    const title = '[' + t.id + '] Änderung · ' + name;
-    $('#editLink').href = repo + '/issues/new?' + new URLSearchParams({
-      template:'aenderung.yml', title, ersatz:text
-    });
-  };
-  picker.onchange();
-  $('#edit').showModal();
+async function legacy() {
+  try {
+    const res = await fetch('https://api.github.com/repos/orim03/11it-lf06/issues?state=open&per_page=100&sort=updated',
+      {credentials:'omit',referrerPolicy:'no-referrer',signal:AbortSignal.timeout(12000)});
+    if (!res.ok) return;
+    githubIssues=(await res.json()).filter(i=>!i.pull_request && /^\[(Fehlt|LF-|K-)/.test(i.title));
+    if(githubIssues.length) applyPosts();
+    if(location.hash.startsWith('#K-')) jump();
+  } catch { /* Older GitHub posts are optional. */ }
 }
 
 function sourcePanel(t) {
   const source = build('div', '', 'source');
-  if (t.issue) {
+  if (t.guest) {
+    source.append(build('strong','Aus der Klasse · ' + stamp(t.guest)));
+    if (t.guest.ext) source.append(download(t.guest));
+  } else if (t.issue) {
     source.append(link('Originalbeitrag auf GitHub', '/issues/' + t.issue),
       build('small', 'Eingestellt am ' + t.date + ' · Aus der Klasse, noch ungeprüft.'));
   } else {
@@ -110,6 +102,14 @@ function sourcePanel(t) {
       build('small', 'Zuerst im Schulportal anmelden. Dann „mein Unterricht“ → Lernfeld 06 → Historie → ' + t.date + '.'));
   }
   for (const number of t.revisions) source.append(link('Änderung #' + number, '/issues/' + number));
+  if (t.changes.length) {
+    const history=build('details');
+    history.append(build('summary','Bisherige Fassungen ('+t.changes.length+')'));
+    for (const item of t.changes) {
+      history.append(build('small',item.label + ' vor Änderung ' + stamp(item)), build('p',item.before));
+    }
+    source.append(history);
+  }
   return source;
 }
 
@@ -117,15 +117,19 @@ function solutionPanel(t) {
   const panel = build('section', '', 'solutions');
   panel.append(build('strong', 'Lösungen der Klasse'));
   if (!t.solutions.length) panel.append(build('small', synced ?
-    'Noch keine Lösung geteilt.' : 'Beiträge direkt auf GitHub prüfen.'));
+    'Noch keine Lösung geteilt.' : 'Beiträge werden abgerufen.'));
   for (const item of t.solutions) {
+    if (item.guest) {panel.append(showPost(item.guest)); continue;}
     const post = build('div', '', 'solution');
     post.append(link('Lösung #' + item.number + ' · Dateien und Kommentare', '/issues/' + item.number));
     if (item.text) post.append(build('p', item.text));
     panel.append(post);
   }
   for (const number of t.proposals) panel.append(link('Vorschlag #' + number, '/issues/' + number));
-  panel.append(link('Alle Beiträge zur Aufgabe', '/issues?q=is%3Aissue+%22' + t.id + '%22+in%3Atitle'));
+  const add=build('button','Kommentieren');
+  add.onclick=()=>compose('comment',t);
+  panel.append(add);
+  if(t.comments.length) panel.append(build('strong','Kommentare'), ...t.comments.map(showPost));
   return panel;
 }
 
@@ -172,9 +176,9 @@ function row(t) {
     results.scrollIntoView({block:'nearest'});
   };
   const edit = build('button', 'Bearbeiten');
-  edit.onclick = () => editTask(t);
-  const submit = link('Lösung teilen', '/issues/new?template=loesung.yml&title=' +
-    encodeURIComponent('[' + t.id + '] Lösung · ' + t.title));
+  edit.onclick = () => compose('edit', t);
+  const submit = build('button','Lösung teilen');
+  submit.onclick=()=>compose('solution',t);
   submit.className = 'contribute';
   submit.setAttribute('aria-label', 'Lösung teilen für ' + t.id);
   actions.append(count, submit, edit);
@@ -198,7 +202,7 @@ function row(t) {
     }
     detail.append(table);
   }
-  if (!t.issue) detail.append(link('Aufgabenordner', '/tree/main/aufgaben/' + t.id + '-' + t.slug));
+  if (!t.guest && !t.issue) detail.append(link('Aufgabenordner', '/tree/main/aufgaben/' + t.id + '-' + t.slug));
   el.append(box, toggle, actions, detail);
   return el;
 }
@@ -251,10 +255,14 @@ function jump() {
 }
 
 async function start() {
-  const res = await fetch('aufgaben.json?v=4', {cache: 'no-cache'});
+  const res = await fetch('aufgaben.json?v=5', {cache: 'no-cache'});
   if (!res.ok) throw Error('Daten fehlen');
   original = await res.json();
-  tasks = collectTasks(original, []);
+  tasks = withGuestPosts(collectTasks(original, []), []);
+  for(const a of document.querySelectorAll('.newTask')) a.onclick=()=>compose('task');
+  for(const d of document.querySelectorAll('dialog')) d.querySelector('.close').onclick=()=>{if(!sending)d.close();};
+  $('#write').oncancel=e=>{if(sending)e.preventDefault();};
+  $('#recent').onclick=recent;
   $('#refresh').onclick = refresh;
   for (const name of new Set(tasks.map(t => t.group))) group.add(new Option(name, name));
   search.oninput = group.onchange = render;
@@ -264,6 +272,7 @@ async function start() {
   render();
   jump();
   refresh();
+  legacy();
   window.addEventListener('pageshow', event => { if (event.persisted) refresh(); });
 }
 start().catch(() => list.replaceChildren(build('p', 'Die Liste konnte nicht geladen werden.'),

@@ -5,10 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Die 11 IT sammelt Übungen, Themen und offene Fragen aus dem Lernfeld 06. Stelle deine persönliche Checkliste zusammen.">
   <title>Aufgabenmappe · 11 IT · LF 06</title>
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
   <link rel="icon" type="image/svg+xml" href="mark.svg">
-  <script src="klasse.js?v=4" defer></script>
-  <script src="app.js?v=4" defer></script>
+  <script src="klasse.js?v=5" defer></script>
+  <script src="beitraege.js?v=5" defer></script>
+  <script src="app.js?v=5" defer></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -21,15 +22,14 @@
   </svg>
   <header><nav class="wrap">
     <a class="brand" href="./"><img src="mark.svg" alt="" width="36" height="36">11 IT <span>/</span> LF 06</a>
-    <a class="talk" href="https://github.com/orim03/11it-lf06/issues/1"><svg><use href="#chat"/></svg>Kommentare</a>
-    <a class="contribute" href="https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml">Aufgabe ergänzen <svg><use href="#arrow"/></svg></a>
+    <button class="contribute newTask" type="button">+ Aufgabe ergänzen</button>
   </nav></header>
   <main class="wrap">
     <section class="hero">
       <div>
         <div class="eyebrow">Schuljahr 2026/27 <i></i> 1. Halbjahr</div>
         <h1>Aufgaben &amp; Lösungen<span>.</span></h1>
-        <p>Tippe auf eine Aufgabe für Details und Quelle. Zum Teilen genügt ein GitHub-Konto. Alle Beiträge sind öffentlich.</p>
+        <p>Teile Aufgaben, Lösungen und Kommentare direkt hier ohne Anmeldung. Alle Beiträge sind öffentlich.</p>
         <div class="progress"><div><strong id="score" aria-live="polite">Dein Fortschritt</strong><span id="percent"></span></div>
         <progress value="0" max="1" aria-label="Dein Fortschritt"></progress>
         <small id="save">Häkchen bleiben in diesem Browser.</small></div>
@@ -38,7 +38,7 @@
     </section>
     <div class="deadline"><strong>Abgabe am Mittwoch</strong><span>Eigene ZIP per E-Mail an die Lehrkraft senden.</span></div>
     <section class="community" aria-label="Beiträge der Klasse">
-      <a href="https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+sort%3Aupdated-desc"><svg><use href="#chat"/></svg>Alle Beiträge</a>
+      <button id="recent" type="button">Letzte Beiträge</button>
       <button id="refresh">Aktualisieren</button>
       <a href="https://github.com/orim03/11it-lf06/blob/main/CONTRIBUTING.md">Kurzanleitung <svg><use href="#arrow"/></svg></a>
     </section>
@@ -60,22 +60,36 @@
       <noscript>Die Checkliste braucht JavaScript. <a href="https://github.com/orim03/11it-lf06/tree/main/aufgaben">Alle Ordner auf GitHub ansehen</a></noscript>
     </section>
     <aside><div><h2>Fehlt eine Aufgabe?</h2><p>Auch ein Datum oder ein Stichwort hilft der Klasse weiter.</p></div>
-      <a class="contribute" href="https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml">Aufgabe ergänzen <svg><use href="#arrow"/></svg></a>
+      <button class="contribute newTask" type="button">+ Aufgabe ergänzen</button>
     </aside>
+    <p id="notice" role="status"></p>
     <footer><p>Sammlung der 11 IT · Stand der Kursmappe vom 16.12.2026<br>Die KI-Zusammenfassungen verlinken auf die Kursmappe. Klassenbeiträge sind ungeprüft. Bitte nur eigene, freigegebene Dateien ohne persönliche Daten anhängen.</p>
     <a href="https://github.com/orim03/11it-lf06">GitHub-Repo <svg><use href="#arrow"/></svg></a></footer>
   </main>
-  <dialog id="edit" aria-labelledby="editTitle">
-    <form method="dialog">
-      <button class="close" aria-label="Schließen">×</button>
-      <h2 id="editTitle">Aufgabe bearbeiten</h2>
-      <p id="editName"></p>
-      <label for="field">Welchen Teil möchtest du ändern?</label>
-      <select id="field"></select>
-      <p id="before"></p>
-      <p>Ändere den vorausgefüllten Text auf GitHub und sende ihn ab. Dein Vorschlag ist öffentlich. Die Änderung erscheint nach Freigabe im Aufgabentext.</p>
-      <a class="contribute" id="editLink">Auf GitHub bearbeiten <svg><use href="#arrow"/></svg></a>
+  <dialog id="write" aria-labelledby="writeTitle">
+    <form id="send">
+      <button type="button" class="close" aria-label="Schließen">×</button>
+      <h2 id="writeTitle">Aufgabe ergänzen</h2>
+      <p id="context"></p>
+      <div id="taskTitle"><label for="name">Titel der Aufgabe</label>
+        <input id="name" maxlength="100" placeholder="z. B. Übung zu Darlehen"></div>
+      <div id="chooser"><label for="field">Welchen Teil möchtest du ändern?</label>
+        <select id="field"></select></div>
+      <label id="textLabel" for="entry">Beschreibung</label>
+      <textarea id="entry" rows="5" maxlength="4000"></textarea>
+      <div id="attach"><label for="attachment">Datei anhängen · bis 8 MB</label>
+        <input type="file" id="attachment" accept=".pdf,.png,.jpg,.jpeg,.txt,.docx,.xlsx,.pptx">
+        <small>PDF, Foto (JPG, PNG), TXT, Word, Excel oder PowerPoint</small>
+      </div>
+      <p class="warning">Sofort öffentlich. Entferne persönliche Daten und teile nur eigene oder freigegebene Inhalte.</p>
+      <p id="error" role="alert"></p>
+      <button class="contribute" id="publish" type="submit">Veröffentlichen</button>
     </form>
+  </dialog>
+  <dialog id="history" aria-labelledby="historyTitle">
+    <button class="close" aria-label="Schließen">×</button>
+    <h2 id="historyTitle">Letzte Beiträge</h2>
+    <div id="historyBody"></div>
   </dialog>
 </body>
 </html>
