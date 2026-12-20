@@ -1,8 +1,8 @@
 # LF-02 · Darlehensarten und Kreditsicherheiten
 
-12.08.2026 · Darlehen · Übung
+12.08.2026 · Darlehen · Übung · **Zu klären**
 
-Suche die Übungen zu Darlehensarten und ihrer Absicherung. Welche Fälle oder Aufgabennummern habt ihr bearbeitet?
+Geübt wurden Darlehensformen und die Absicherung von Krediten. Der Anhang enthält ein Interview über KI, keine Darlehensrechnungen. Welche Übungsfälle ihr lösen solltet, bleibt offen.
 
 ## Beiträge
 

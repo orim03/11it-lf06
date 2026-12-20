@@ -1,8 +1,8 @@
 # LF-09 · Projektkosten kalkulieren
 
-30.09.2026 · Projektkosten · Hausaufgabe
+30.09.2026 · Projektkosten · Hausaufgabe · **Zu klären**
 
-Zur Kalkulation war ein Video verlinkt. Klärt, ob dazu ein Rechenweg, eine Zusammenfassung oder nur das Ansehen vorgesehen war.
+Der Hausaufgabenlink unter Projektkalkulation führt zu einem Video von Christian Stöcker über die Macht und Ziele von Tech-Unternehmern. Ein konkreter Arbeitsauftrag dazu fehlt. Klärt, ob der Link zum Thema gehört und ob schriftliche Ergebnisse erwartet wurden.
 
 ## Beiträge
 

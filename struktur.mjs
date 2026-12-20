@@ -14,6 +14,13 @@ for (const t of tasks) {
   for (const key of ['group', 'title', 'note', 'kind']) assert.ok(typeof t[key] === 'string' && t[key].trim());
   const file = 'aufgaben/' + t.id + '-' + t.slug + '/README.md';
   assert.ok(existsSync(file), 'Ordner fehlt für ' + t.id);
-  assert.ok(readFileSync(file, 'utf8').includes(t.title), 'Titel prüfen bei ' + t.id);
+  const markdown = readFileSync(file, 'utf8');
+  for (const text of [t.title, t.note, ...(t.steps || []).flat()]) {
+    assert.ok(markdown.includes(text), 'Text prüfen bei ' + t.id);
+  }
+  for (const row of t.table || []) {
+    assert.equal(row.length, t.table[0].length);
+    assert.ok(markdown.includes('| ' + row.join(' | ') + ' |'), 'Daten prüfen bei ' + t.id);
+  }
 }
 console.log(ids.size + ' Einträge und Aufgabenordner geprüft.');

@@ -2,7 +2,11 @@
 
 25.11.2026 · Qualität & Gesellschaft · Hausaufgabe
 
-Im Zusammenhang mit Qualitätsmanagement ging es um NVIDIA. Beurteile in eigenen Worten, wie viel Einfluss einzelne Personen auf Unternehmen und Aktienkurse haben sollten.
+Der Unterrichtseintrag verbindet Qualitätsmanagement mit der Entwicklung von NVIDIA.
+
+## Arbeitsaufträge
+
+- **Stellungnahme** — Beurteile, wie stark einzelne Personen die Entwicklung eines Unternehmens und seinen Börsenkurs beeinflussen dürfen. Eine bestimmte Textlänge ist im Portal nicht angegeben.
 
 ## Beiträge
 

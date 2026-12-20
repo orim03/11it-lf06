@@ -2,7 +2,7 @@
 
 02.09.2026 · Netzplantechnik · Übung · **Zu klären**
 
-War dies die Fortsetzung von Block 1 oder eine zusätzliche Übung? Vergleicht eure Aufzeichnungen, bevor ihr denselben Netzplan zweimal einordnet.
+Für den 2. September ist eine weitere Netzplanübung eingetragen. An diesem Tag endete auch die Abgabefrist von LF-05. Es liegt kein eigenes Blatt vor, das eine zusätzliche Aufgabe bestätigt.
 
 ## Beiträge
 

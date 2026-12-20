@@ -2,7 +2,29 @@
 
 19.08.2026 · Netzplantechnik · Hausaufgabe
 
-Als Einstieg war eine digitale Pinnwand verlinkt. Prüfe, ob du dazu eine Übersicht oder Notizen angelegt hast.
+Auf der verlinkten Pinnwand geht es um die Umstellung der Textverarbeitung auf EDV. Für die Zeitplanung sind 13 Vorgänge vorgegeben.
+
+## Arbeitsaufträge
+
+- **Balkendiagramm** — Wähle ein geeignetes Programm und stelle den Ablauf als Balkendiagramm dar. Nutze die Dauern und Abhängigkeiten aus der Tabelle. Im Diagramm sollen Anfang, Ende, parallele Arbeiten und Gesamtdauer erkennbar sein.
+
+## Ausgangsdaten
+
+| Nr. | Schritt | Tage | Nach Nr. |
+| --- | --- | --- | --- |
+| 1 | Grundsatzentscheidung | 2 | – |
+| 2 | Angebote anfragen | 14 | 1 |
+| 3 | Team informieren | 1 | 1 |
+| 4 | Gerät 1 prüfen | 1 | 2 |
+| 5 | Gerät 2 prüfen | 2 | 2 |
+| 6 | Gerät 3 prüfen | 1 | 2 |
+| 7 | Anbieter wählen | 1 | 4, 5, 6 |
+| 8 | Lieferung | 5 | 7 |
+| 9 | Raum bestimmen | 2 | 7 |
+| 10 | Elektrik vorbereiten | 2 | 9 |
+| 11 | Rechner aufstellen | 1 | 8, 10 |
+| 12 | Team schulen | 7 | 3, 11 |
+| 13 | Betrieb aufnehmen | 1 | 12 |
 
 ## Beiträge
 

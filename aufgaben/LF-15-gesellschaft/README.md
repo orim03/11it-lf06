@@ -2,7 +2,7 @@
 
 09.12.2026 · Qualität & Gesellschaft · Thema · **Zu klären**
 
-Der Gesprächsanlass steht in der Kursmappe. Ob es eine schriftliche Aufgabe dazu gab, ist offen.
+Im Kurs wurde diskutiert, was eine lebenswerte Gesellschaft ausmacht. Eine schriftliche Aufgabenstellung oder ein Anhang ist für diesen Tag nicht eingetragen.
 
 ## Beiträge
 

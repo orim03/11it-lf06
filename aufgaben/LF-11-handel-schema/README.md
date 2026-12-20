@@ -1,8 +1,8 @@
 # LF-11 · Kalkulationsschema im Handel
 
-04.11.2026 · Handelskalkulation · Thema · **Zu klären**
+04.11.2026 · Handelskalkulation · Material · **Zu klären**
 
-Für diesen Termin ist eine Übersicht zur Kalkulation hinterlegt. Prüft, ob ihr das vorherige Blatt fortgesetzt oder ein neues Schema erstellt habt.
+Die einseitige Übersicht zeigt am Monitorbeispiel 17 Positionen vom Listeneinkaufspreis bis zum Bruttoverkaufspreis. Sie nennt die Prozentbasis für Vorwärts- und Rückwärtsrechnung. Eine weitere Aufgabe ist darin nicht ausgewiesen.
 
 ## Beiträge
 

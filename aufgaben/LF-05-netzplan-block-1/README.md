@@ -2,7 +2,31 @@
 
 26.08.2026 · Netzplantechnik · Abgabe
 
-Zur Übung gehörte ein interaktives Arbeitsblatt. Die damalige Abgabe lief vom 26. August bis zum 2. September. Prüfe deine gespeicherten Ergebnisse.
+Im interaktiven Blatt soll ein Team 42 IT-Arbeitsplätze in 16 statt 20 Arbeitstagen einrichten. Der Auftrag ist 68.000 € wert. Pro Tag Verspätung fallen 2.500 € an. C, E und G beanspruchen jeweils beide verfügbaren Techniker.
+
+## Arbeitsaufträge
+
+- **Phase 1 · Projektprobleme** — Sammelt am Beispiel von BER und Elbphilharmonie mindestens vier Gründe für Verzögerungen. Ordnet mit Begründung zu, welche davon bessere Netzplanung hätte verhindern können.
+- **Phase 2 · Ausgangslage** — Berechnet den kritischen Pfad und die Puffer von C, D und G. Notiert vorab, wo ihr Zeit gewinnen würdet und warum.
+- **Phase 3 · Optionen vergleichen** — Prüft die fünf Optionen einzeln und begründet, welche keine Zeit spart. B per Express spart 2 Tage für 3.400 €. Ein zusätzliches Team bei E spart 2 Tage für 2.800 €. Wochenendarbeit bei F spart 1 Tag für 1.200 €. Für H ist ein Webinar parallel zu G mit 1 Tag Ersparnis ohne Mehrkosten, aber mit Qualitätsrisiko vorgesehen. Externe Image-Erstellung bei D spart 2 Tage für 1.900 €.
+- **Phase 3 · Neu planen** — Wählt Maßnahmen, berechnet nach jeder Änderung die Dauer und den kritischen Pfad neu und prüft die Personalbelegung. Dokumentiert den Rechenweg für jeden Vorgang. Vergleicht Mehrkosten mit der Vertragsstrafe.
+- **Phase 3 · Entscheidung** — Fasst in genau drei Sätzen für die Geschäftsführung zusammen, ob der Termin hält, welche Kosten entstehen und welches Risiko bleibt.
+- **Phase 3 · Zusatz** — Erreicht den Zieltermin mit höchstens 6.000 € Mehrkosten. Begründet das eingegangene Risiko.
+- **Phase 4 · Auswertung** — Haltet zu jedem anderen Team einen überzeugenden Punkt und eine Rückfrage fest. Vergleicht günstigere Lösungen und deren Nachteile. Formuliert drei Merksätze, nennt je Person ein anonymisiertes Betriebsbeispiel mit Entscheidungsweg und Kundeninformation und bewertet eure erste Vermutung. Sichert euer Lernprodukt als Download oder PDF.
+
+## Ausgangsdaten
+
+| ID | Arbeitspaket | Tage | Nach |
+| --- | --- | --- | --- |
+| A | Start und Anforderungen | 2 | – |
+| B | Hardware beschaffen | 6 | A |
+| C | Verkabelung vorbereiten | 4 | A |
+| D | Systemabbild testen | 3 | A |
+| E | Geräte installieren | 5 | B, C |
+| F | Image verteilen und konfigurieren | 4 | D, E |
+| G | Daten übertragen | 3 | E |
+| H | Schulung | 2 | F |
+| I | Projekt übergeben | 1 | G, H |
 
 ## Beiträge
 
