@@ -24,6 +24,12 @@ Plane den Bau einer Spezialmaschine. Die Knotenübersicht erklärt Vorgangsnumme
 | 8 | Probelauf | 1 | 7 |
 | 9 | Abnehmen | 1 | 8 |
 
+## Quelle der KI-Zusammenfassung
+
+[Schulportal · Kursmappe LF 06](https://start.schulportal.hessen.de/meinunterricht.php?a=sus_view&id=4105) · 19.08.2026 · 3.–4. Stunde · „Übungen Netzplantechnik“ → „Übung Netzplan.pdf“, S. 1, Situation 1, a–c. Ergänzend „Netzplantechnik-Knotenübersicht.docx“.
+
+Melde dich bei Bedarf zuerst im Schulportal an. Öffne unter „mein Unterricht“ die Historie von Lernfeld 06 und suche nach dem Datum.
+
 ## Beiträge
 
 [**Lösung teilen**](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-04%5D%20L%C3%B6sung%20%C2%B7%20Netzplan%20und%20Vorgangsknoten) · [Beiträge ansehen](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+%22LF-04%22+in%3Atitle) · [Kurzanleitung](../../CONTRIBUTING.md) · [Zur Checkliste](https://orim03.github.io/11it-lf06/?v=3#LF-04)

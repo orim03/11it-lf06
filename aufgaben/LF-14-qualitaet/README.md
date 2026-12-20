@@ -16,6 +16,12 @@ QM-Block 1 wurde am 2. und 16. Dezember bereitgestellt. Aufgaben 1 bis 7 sind Ba
 - **7 · Stellungnahme** — Schreibt zu zweit höchstens eine Seite für die Geschäftsführung. Ordnet die Probleme nach Qualitätsebene ein, verwendet die Zahlen aus Aufgabe 3 und wägt Nutzen und Grenzen von ISO 9001 ab. Für eine Ausschreibung ist ein QM-Nachweis nötig. Begründet eure Empfehlung. E – Ergänzt zwei messbare Qualitätsziele.
 - **Selbstcheck** — Gehe die Lernziele durch und vergleiche deine erste Bewertung mit deinem jetzigen Urteil.
 
+## Quelle der KI-Zusammenfassung
+
+[Schulportal · Kursmappe LF 06](https://start.schulportal.hessen.de/meinunterricht.php?a=sus_view&id=4105) · 02.12.2026 · 1.–2. Stunde · „Was ist Qualität?“ → „QM Block 1 - Was ist Qualität.md“, Arbeitsaufträge 1–7. Auch am 16.12. als PDF hinterlegt.
+
+Melde dich bei Bedarf zuerst im Schulportal an. Öffne unter „mein Unterricht“ die Historie von Lernfeld 06 und suche nach dem Datum.
+
 ## Beiträge
 
 [**Lösung teilen**](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-14%5D%20L%C3%B6sung%20%C2%B7%20Qualit%C3%A4t%20verstehen%20%C2%B7%20QM-Block%201) · [Beiträge ansehen](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+%22LF-14%22+in%3Atitle) · [Kurzanleitung](../../CONTRIBUTING.md) · [Zur Checkliste](https://orim03.github.io/11it-lf06/?v=3#LF-14)

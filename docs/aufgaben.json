@@ -7,7 +7,8 @@
     "kind": "Thema",
     "open": true,
     "slug": "darlehensarten",
-    "note": "Für die Wiederholung der Darlehensarten ist weder ein Arbeitsblatt noch eine bestimmte Teilaufgabe angegeben. Prüft eure Mitschriften vom 12. August."
+    "note": "Für die Wiederholung der Darlehensarten ist weder ein Arbeitsblatt noch eine bestimmte Teilaufgabe angegeben. Prüft eure Mitschriften vom 12. August.",
+    "source": "1.–3. Stunde · „Wiederholung Darlehensarten“. Nur der Themeneintrag ist belegt."
   },
   {
     "id": "LF-02",
@@ -17,7 +18,8 @@
     "kind": "Übung",
     "open": true,
     "slug": "darlehenssicherung",
-    "note": "Geübt wurden Darlehensformen und die Absicherung von Krediten. Der Anhang enthält ein Interview über KI, keine Darlehensrechnungen. Welche Übungsfälle ihr lösen solltet, bleibt offen."
+    "note": "Geübt wurden Darlehensformen und die Absicherung von Krediten. Der Anhang enthält ein Interview über KI, keine Darlehensrechnungen. Welche Übungsfälle ihr lösen solltet, bleibt offen.",
+    "source": "3.–4. Stunde · „Übungen Darlehensarten, Darlehenssicherung“. Der Anhang „Harari KI.pdf“ enthält keine passenden Rechenaufgaben."
   },
   {
     "id": "LF-03",
@@ -119,7 +121,8 @@
         "1",
         "12"
       ]
-    ]
+    ],
+    "source": "1.–2. Stunde · „Netzplantechnik“ → Hausaufgabe „Einstieg und Überblick“ → Pinnwand „Ablauforganisation“ → Balkendiagramm und Abbildung „Ausgangslage“."
   },
   {
     "id": "LF-04",
@@ -205,7 +208,8 @@
         "1",
         "8"
       ]
-    ]
+    ],
+    "source": "3.–4. Stunde · „Übungen Netzplantechnik“ → „Übung Netzplan.pdf“, S. 1, Situation 1, a–c. Ergänzend „Netzplantechnik-Knotenübersicht.docx“."
   },
   {
     "id": "LF-05",
@@ -307,7 +311,8 @@
         "1",
         "G, H"
       ]
-    ]
+    ],
+    "source": "1.–2. Stunde · „Übung Netzplan“ → „Block1_Projektplanung_Netzplan.html“, Phasen 1–4 und Zusatzbedingung. Damalige Abgabefrist bis 02.09."
   },
   {
     "id": "LF-06",
@@ -317,7 +322,8 @@
     "kind": "Übung",
     "open": true,
     "slug": "netzplan-fortsetzung",
-    "note": "Für den 2. September ist eine weitere Netzplanübung eingetragen. An diesem Tag endete auch die Abgabefrist von LF-05. Es liegt kein eigenes Blatt vor, das eine zusätzliche Aufgabe bestätigt."
+    "note": "Für den 2. September ist eine weitere Netzplanübung eingetragen. An diesem Tag endete auch die Abgabefrist von LF-05. Es liegt kein eigenes Blatt vor, das eine zusätzliche Aufgabe bestätigt.",
+    "source": "3.–4. Stunde · „Übungen Netzplan“. Kein eigenes Aufgabenblatt. Die Zuordnung zu LF-05 ist eine Vermutung."
   },
   {
     "id": "LF-07",
@@ -389,7 +395,8 @@
         "Beratung",
         "6"
       ]
-    ]
+    ],
+    "source": "1.–2. Stunde · „Kosten im IT-Betrieb“ → „Kosten im Projekt.pdf“, PDF-Seiten 6–7 (aufgedruckt 7–8), A1–A3."
   },
   {
     "id": "LF-08",
@@ -417,7 +424,8 @@
         "B3 · Zusatzaufgabe",
         "Bei Zahlung innerhalb von acht Tagen wird Skonto genutzt. Ermittelt den Überweisungsbetrag und vergleicht den tatsächlichen Gewinn mit dem geplanten."
       ]
-    ]
+    ],
+    "source": "3.–4. Stunde · „Kosten im Projekt II – Angebotskalkulation“ → „Die-Angebotskalkulation.pdf“, S. 7, B1–B3."
   },
   {
     "id": "LF-09",
@@ -427,7 +435,8 @@
     "kind": "Hausaufgabe",
     "open": true,
     "slug": "projektkalkulation",
-    "note": "Der Hausaufgabenlink unter Projektkalkulation führt zu einem Video von Christian Stöcker über die Macht und Ziele von Tech-Unternehmern. Ein konkreter Arbeitsauftrag dazu fehlt. Klärt, ob der Link zum Thema gehört und ob schriftliche Ergebnisse erwartet wurden."
+    "note": "Der Hausaufgabenlink unter Projektkalkulation führt zu einem Video von Christian Stöcker über die Macht und Ziele von Tech-Unternehmern. Ein konkreter Arbeitsauftrag dazu fehlt. Klärt, ob der Link zum Thema gehört und ob schriftliche Ergebnisse erwartet wurden.",
+    "source": "3.–4. Stunde · „Kosten im Projekt – Kalkulation“ → Hausaufgabe mit Videolink. Ein schriftlicher Auftrag ist dort nicht genannt."
   },
   {
     "id": "LF-10",
@@ -463,7 +472,8 @@
         "f · Preisaktion",
         "Ein Mantel kostete vor der 20-prozentigen Preissenkung 300 €. Ursprünglich betrug die Handelsspanne 40 %, die Handlungskosten lagen bei 30 %. Bestimme den verbleibenden Gewinn in Prozent."
       ]
-    ]
+    ],
+    "source": "3.–4. Stunde · „Kalkulation im Handel“ → „Kalkulation im Handel Übungen.pdf“, S. 1, Aufgaben a–f."
   },
   {
     "id": "LF-11",
@@ -473,7 +483,8 @@
     "kind": "Material",
     "open": true,
     "slug": "handel-schema",
-    "note": "Die einseitige Übersicht zeigt am Monitorbeispiel 17 Positionen vom Listeneinkaufspreis bis zum Bruttoverkaufspreis. Sie nennt die Prozentbasis für Vorwärts- und Rückwärtsrechnung. Eine weitere Aufgabe ist darin nicht ausgewiesen."
+    "note": "Die einseitige Übersicht zeigt am Monitorbeispiel 17 Positionen vom Listeneinkaufspreis bis zum Bruttoverkaufspreis. Sie nennt die Prozentbasis für Vorwärts- und Rückwärtsrechnung. Eine weitere Aufgabe ist darin nicht ausgewiesen.",
+    "source": "1.–2. Stunde · „Kalkulation im Handel“ → „Übersicht Kalkulation.pdf“, S. 1. Das Blatt ist eine Rechenhilfe."
   },
   {
     "id": "LF-12",
@@ -483,7 +494,8 @@
     "kind": "Übung",
     "open": true,
     "slug": "handel-anwendung",
-    "note": "Die dreiseitige Übersicht ergänzt das Monitorbeispiel um Prozentrechnung, Kalkulationszuschlag, Faktor, Handelsspanne, Preisuntergrenzen sowie Vorwärts-, Rückwärts- und Differenzkalkulation. Die im Unterricht erwähnte Übung steht nicht im Anhang. Bitte ergänzt den Fall aus euren Notizen."
+    "note": "Die dreiseitige Übersicht ergänzt das Monitorbeispiel um Prozentrechnung, Kalkulationszuschlag, Faktor, Handelsspanne, Preisuntergrenzen sowie Vorwärts-, Rückwärts- und Differenzkalkulation. Die im Unterricht erwähnte Übung steht nicht im Anhang. Bitte ergänzt den Fall aus euren Notizen.",
+    "source": "3.–4. Stunde · „Kalkulation Übersicht und Übung“ → „Kalkulation im Handel Übersicht.pdf“, S. 1–3. Im Anhang steht kein eigener Übungsfall."
   },
   {
     "id": "LF-13",
@@ -499,7 +511,8 @@
         "Stellungnahme",
         "Beurteile, wie stark einzelne Personen die Entwicklung eines Unternehmens und seinen Börsenkurs beeinflussen dürfen. Eine bestimmte Textlänge ist im Portal nicht angegeben."
       ]
-    ]
+    ],
+    "source": "3.–4. Stunde · „Qualitätsmanagement und die Entwicklung bei NVIDIA“ → Text im Bereich Hausaufgaben."
   },
   {
     "id": "LF-14",
@@ -547,7 +560,8 @@
         "Selbstcheck",
         "Gehe die Lernziele durch und vergleiche deine erste Bewertung mit deinem jetzigen Urteil."
       ]
-    ]
+    ],
+    "source": "1.–2. Stunde · „Was ist Qualität?“ → „QM Block 1 - Was ist Qualität.md“, Arbeitsaufträge 1–7. Auch am 16.12. als PDF hinterlegt."
   },
   {
     "id": "LF-15",
@@ -557,7 +571,8 @@
     "kind": "Thema",
     "open": true,
     "slug": "gesellschaft",
-    "note": "Im Kurs wurde diskutiert, was eine lebenswerte Gesellschaft ausmacht. Eine schriftliche Aufgabenstellung oder ein Anhang ist für diesen Tag nicht eingetragen."
+    "note": "Im Kurs wurde diskutiert, was eine lebenswerte Gesellschaft ausmacht. Eine schriftliche Aufgabenstellung oder ein Anhang ist für diesen Tag nicht eingetragen.",
+    "source": "3.–4. Stunde · „Wie sieht eine lebenswerte Gesellschaft aus?“ Nur die Themenfrage ist eingetragen."
   },
   {
     "id": "LF-16",
@@ -639,6 +654,7 @@
         "27",
         "40 €"
       ]
-    ]
+    ],
+    "source": "1.–2. Stunde · „QM - Fehler finden und abstellen“ → „QM_Block2_Fehler_finden_und_abstellen.pdf“, Arbeitsaufträge 1–5 und Selbstcheck."
   }
 ]

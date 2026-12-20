@@ -1,8 +1,10 @@
 # 11 IT · Lernfeld 06
 
-[**Aufgabenmappe öffnen**](https://orim03.github.io/11it-lf06/?v=3) · [Aufgabe ergänzen](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml) · [Alle Beiträge](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+sort%3Aupdated-desc) · [Kurzanleitung](CONTRIBUTING.md)
+[**Aufgabenmappe öffnen**](https://orim03.github.io/11it-lf06/?v=4) · [Aufgabe ergänzen](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml) · [Alle Beiträge](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+sort%3Aupdated-desc) · [Kurzanleitung](CONTRIBUTING.md)
 
-**Lösung teilen** geht in drei Schritten. Öffne eine Aufgabe auf der Website, klicke auf **Lösung teilen** und schicke deinen Text oder Anhang über GitHub ab. Der Titel ist vorausgefüllt. Du brauchst nur ein GitHub-Konto. Bitte entferne Namen und persönliche Daten vor dem Hochladen. Beiträge sind sofort öffentlich. Die Übernahme in die Aufgabenordner erfolgt nach Prüfung.
+**Direkt in der Liste** siehst du die Zahl der Lösungen. Tippe auf „Lösung teilen“ für eine eigene Datei oder einen Text. „Aufgabe ergänzen“ legt eine neue Aufgabe unter „Aus der Klasse“ an. „Bearbeiten“ öffnet die Auswahl für einen Änderungsvorschlag. Die Beiträge laufen über GitHub und sind öffentlich. Ein GitHub-Konto genügt.
+
+Bei den 16 aus dem Unterricht zusammengefassten Einträgen steht die Quelle mit Datum und Fundstelle. Der Link zur Kursmappe setzt die Anmeldung im Schulportal voraus.
 
 Wir sammeln die Aufgaben aus dem Schuljahr 2026/27. Mit der Checkliste kannst du abgleichen, welche Unterlagen du bereits hast. Deine Häkchen bleiben im jeweiligen Browser. Über „Liste drucken“ kannst du die gefilterte Ansicht auch als PDF sichern.
 
@@ -12,7 +14,7 @@ Wir sammeln die Aufgaben aus dem Schuljahr 2026/27. Mit der Checkliste kannst du
 
 1. Gehe die Liste durch. Öffne einen Eintrag, um Hinweise, Beiträge und Fragen zu finden. „Abgabe“ bezeichnet eine frühere Abgabe im Schulportal.
 2. Sammle deine eigenen Ergebnisse in einem lokalen Ordner außerhalb des Repos. Benenne die Dateien eindeutig, etwa `LF-04-netzplan.pdf`. Kennzeichne übernommene Ideen, Quellen und Hilfsmittel nach den Kursvorgaben.
-3. Prüfe unter „Fehlt mir“, was du noch brauchst. Gleiche die Einträge unter „Zu klären“ mit der Klasse ab.
+3. Prüfe unter „Fehlt mir“, was du noch brauchst. Gleiche die Einträge unter „Unklar“ mit der Klasse ab.
 4. Komprimiere deinen Ordner als ZIP. Öffne die ZIP probeweise und prüfe, ob alle Dateien enthalten und lesbar sind. Hänge sie an deine E-Mail an die Lehrkraft an. Die Adresse bleibt im Kurs.
 
 ## Was haben wir bearbeitet?

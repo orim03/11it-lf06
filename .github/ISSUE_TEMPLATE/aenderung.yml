@@ -1,0 +1,16 @@
+name: Aufgabe bearbeiten
+description: Einen einzelnen Text in der Aufgabenmappe ändern.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Lass den Titel stehen.** Ändere unten nur den Text, so wie er in der Liste stehen soll.
+        Dein Vorschlag ist öffentlich. Bitte keine persönlichen Daten oder Zugangsdaten einfügen.
+        Die Klasse sieht Vorschläge bei der Aufgabe. Die Kursfassung bleibt erhalten.
+  - type: textarea
+    id: ersatz
+    attributes:
+      label: Neuer Text
+      description: Reiner Text ohne Anhänge. Zum Teilen von Dateien nutze bitte „Lösung teilen“.
+    validations:
+      required: true

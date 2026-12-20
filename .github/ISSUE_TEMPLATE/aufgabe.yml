@@ -6,12 +6,12 @@ body:
     attributes:
       value: |
         **Öffentlich sichtbar.** Entferne vor dem Anhängen Namen, Logins, Noten und private Daten. Lade nur freigegebene, einzelne Dateien hoch.
-        Ersetze „Neue Aufgabe“ im Titel möglichst durch das Thema. Lass [Fehlt] stehen.
+        Ersetze „Neue Aufgabe“ durch das Thema. Lass [Fehlt] stehen, damit dein Beitrag automatisch in der Liste erscheint.
   - type: textarea
     id: beitrag
     attributes:
       label: Aufgabe oder Datei
       description: Schreibe hier oder hänge eine Datei direkt im Textfeld an. Warte vor dem Absenden, bis der Upload fertig ist.
-      placeholder: Was war die Aufgabe? Wenn du es weißt, nenne auch das Datum.
+      placeholder: Was war die Aufgabe? Nenne möglichst das Datum und wo du sie gefunden hast.
     validations:
       required: true

@@ -1,24 +1,16 @@
-# Mitmachen in der 11 IT
+# Aufgaben und Lösungen am Handy oder Laptop
 
-**Zum Mitmachen genügt ein GitHub-Konto.** Lesen geht ohne Anmeldung. Alle Beiträge und Anhänge sind öffentlich. Entferne persönliche Daten, bevor du eine Datei auswählst.
+Öffne die [Aufgabenliste](https://orim03.github.io/11it-lf06/?v=4). Lesen geht ohne Anmeldung. **Zum Schreiben reicht ein GitHub-Konto.** Du brauchst weder Git noch eine Kopie des Repos.
 
-## Eine Lösung teilen
+- **Lösung ansehen** – Tippe auf die Zahl der Lösungen. „Mit Lösung“ filtert die Liste. Über den Link beim Beitrag findest du Anhänge und Kommentare.
+- **Lösung teilen** – Tippe in der Zeile auf „Lösung teilen“. Lass den Titel stehen, schreibe deinen Text oder hänge eine Datei im großen Feld an. Warte, bis der Upload fertig ist. Wähle „Create“ oder „Create issue“.
+- **Aufgabe ergänzen** – Tippe ganz oben auf „Aufgabe ergänzen“. Lass „[Fehlt]“ vor dem Thema stehen. Schreibe den Auftrag und möglichst das Datum dazu oder hänge eine eigene Datei an. Nach dem Absenden steht der Eintrag unter „Aus der Klasse“.
+- **Bearbeiten** – Wähle Titel, Beschreibung oder Teilaufgabe. Ändere den Text im verlinkten GitHub-Formular und lass den Titel des Beitrags unverändert. Der Vorschlag ist öffentlich bei der Aufgabe verlinkt. Die Repo-Pflege entscheidet über die Übernahme.
+- **Quelle prüfen** – Tippe auf den Aufgabentitel. Unter „Quelle“ steht, wo du den Eintrag in der Kursmappe findest. Melde dich vor dem Öffnen im Schulportal an. Für Klassenbeiträge ist der ursprüngliche GitHub-Beitrag die Quelle.
 
-1. Öffne die [Aufgabenmappe](https://orim03.github.io/11it-lf06/?v=3), tippe auf die passende Aufgabe und dann auf **Lösung teilen**.
-2. Melde dich bei GitHub an. Lass den vorgeschlagenen Titel mit der Kennung stehen. Schreibe deinen Rechenweg ins große Feld oder hänge dort eine einzelne Datei an. Am PC kannst du sie auch direkt ins Feld ziehen.
-3. Warte, bis die Datei als Link erscheint. Wähle **Create** oder **Create issue**. Fertig!
+„Aktualisieren“ lädt die offenen Beiträge neu. Die Website zeigt Textvorschauen. Anhänge bleiben auf GitHub. Zeigt die Website einen Ladefehler, findest du [alle Beiträge auch hier](https://github.com/orim03/11it-lf06/issues). Deine Häkchen bleiben auf diesem Gerät und sind nur für dich.
 
-Beispiel für Aufgabe 10a – [Formular zur Handelskalkulation öffnen](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-10%5D%20L%C3%B6sung%20%C2%B7%20Handelskalkulation). Schreib dazu, dass du Teil a bearbeitet hast.
-
-## Eine fehlende Aufgabe ergänzen
-
-Klicke auf [Aufgabe ergänzen](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml). Lass „[Fehlt]“ im Titel stehen und ergänze möglichst das Thema. Beschreibe die Aufgabe oder hänge eine eigene Datei an. Sende den Beitrag mit **Create** ab.
-
-## Wo finde ich die Beiträge?
-
-Unter **Beiträge ansehen** findest du die öffentlichen GitHub-Beiträge zur jeweiligen Aufgabe. Öffne einen Beitrag, um die Datei zu sehen oder einen Kommentar zu schreiben. Die Website verlinkt aktuelle Beiträge nach dem Neuladen. Über [alle Beiträge](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+sort%3Aupdated-desc) findest du auch ältere Einträge.
-
-[Neue Aufgaben](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+is%3Aopen+Fehlt+in%3Atitle) werden zuerst als Vorschläge gesammelt. Die Repo-Pflege übernimmt geprüfte Aufgaben in die Checkliste und gegebenenfalls Dateien in die Ordner. Dafür braucht ihr selbst keine weiteren Schritte.
+**Alles Geteilte ist öffentlich.** Prüfe Dateien schon vor dem Anhängen. Keine persönlichen Daten, privaten Links, Portalbilder oder vollständigen Abgabe-ZIPs hochladen.
 
 ## Optional für GitHub-Erfahrene – direkt zum Ordner beitragen
 
@@ -28,7 +20,7 @@ Unter **Beiträge ansehen** findest du die öffentlichen GitHub-Beiträge zur je
 4. Gib eine kurze Beschreibung ein und speichere über **Commit changes**. Wähle anschließend **Contribute → Open pull request**. Als Ziel sollte `orim03/11it-lf06` mit Branch `main` stehen.
 5. Prüfe unter **Files changed** deine Dateien und erstelle den Pull Request. Nach der Prüfung kann er in die gemeinsame Sammlung übernommen werden.
 
-Wenn der Ordner fehlt, eröffne zuerst ein Issue. Beim Ergänzen einer bestehenden Aufgabe reicht eine Datei im richtigen Ordner. Eigene Varianten bleiben nebeneinander erhalten, etwa `rechnung-handelskalkulation-02.xlsx` oder `loesung-netzplan-variante-b.pdf`. Verwende keine Personennamen im Dateinamen.
+Wenn der Ordner fehlt, nutze „Aufgabe ergänzen“. Beim Ergänzen einer bestehenden Aufgabe reicht eine Datei im richtigen Ordner. Eigene Varianten bleiben nebeneinander erhalten, etwa `rechnung-handelskalkulation-02.xlsx` oder `loesung-netzplan-variante-b.pdf`. Verwende keine Personennamen im Dateinamen.
 
 ## Vor dem Veröffentlichen
 
@@ -39,5 +31,9 @@ Wenn der Ordner fehlt, eröffne zuerst ein Issue. Beim Ergänzen einer bestehend
 - ZIP-Archive für die persönliche Abgabe bleiben lokal. Am Mittwoch sendet jede Person ihre eigene ZIP per E-Mail an die Lehrkraft.
 
 ## Für die Pflege der Liste
+
+Als `orim03` kannst du über „Bearbeiten“ eine geprüfte Textfassung veröffentlichen. Übernimm dafür den gewünschten Text in das passende Feld und sende ihn mit unverändertem Beitragstitel ab. Die Website zeigt pro Feld den zuletzt aktualisierten offenen Änderungsbeitrag von `orim03`. Schließt du ihn, wird die vorige offene Fassung oder der Originaltext sichtbar. Die Kursquelle bleibt nachvollziehbar. Änderungen anderer Personen erscheinen als Vorschläge.
+
+Die Anzeige der Klasse nutzt offene GitHub-Issues. Lass Aufgaben und Lösungen offen, solange sie sichtbar sein sollen. Wird eine Klassenaufgabe dauerhaft übernommen, verknüpfe vorhandene Lösungen über die neue Kennung und prüfe sie, bevor du den Vorschlag schließt.
 
 Die Website liest [docs/aufgaben.json](docs/aufgaben.json). Neue Einträge benötigen eine neue, dauerhafte Kennung und einen Ordner mit README. Ergänze die Tabelle auf der Startseite des Repos und prüfe die Änderungen gemäß [AGENTS.md](AGENTS.md).
