@@ -79,6 +79,16 @@ input[type=checkbox]{margin:0;width:21px;height:21px;accent-color:var(--green)}
 .detail a,footer a{color:var(--green);gap:4px;font-size:14px}
 .detail a{margin:6px 22px 0 0}
 .detail svg,footer svg{height:16px;width:16px}
+.community,.share{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;font-size:14px}
+.community{margin:0 0 18px}
+.community a:last-child{margin-left:auto}
+.share{margin:4px 0 18px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.share a{margin:0}
+.share .contribute{color:white;gap:8px}
+.share small,.posts{flex-basis:100%}
+.posts{display:flex;flex-wrap:wrap;gap:10px}
+.posts:empty{display:none}
+.posts a{background:#eaf1e9;padding:5px 10px;border-radius:8px}
 .help{margin:22px 0 12px}
 aside,footer{margin-top:32px;justify-content:space-between;gap:18px}
 aside{padding:26px 28px;background:#f8ecd5;border-radius:15px}
@@ -95,6 +105,10 @@ footer p{max-width:75%}
   .hero p{font-size:16px}
 }
 @media(max-width:740px){
+  .community,.share{gap:10px 14px}
+  .community a:last-child{margin-left:0}
+  .community{font-size:13px}
+  .share a{font-size:13px}
   nav{gap:15px;height:66px}
   .talk{font-size:0;gap:0}
   .talk svg{width:23px;height:23px}
@@ -129,7 +143,9 @@ footer p{max-width:75%}
   footer p{max-width:100%}
 }
 @media(max-width:380px){.tabs b{display:none}.brand{font-size:15px}nav{gap:10px}.contribute{font-size:13px}}
+@media(max-width:420px){nav .talk{display:none}nav .contribute{padding:9px;font-size:13px}nav{gap:6px}}
 @media print{
+  .community,.share{display:none}
   header,.tools,.tabs,.art,aside,.detail a,.toggle svg,footer a,.hero p,small{display:none}
   article:has(.detail:not([hidden])){break-inside:auto;display:block;padding:0}
   article:has(.detail:not([hidden])) input{display:none}

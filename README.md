@@ -1,6 +1,8 @@
 # 11 IT · Lernfeld 06
 
-[**Persönliche Checkliste öffnen**](https://orim03.github.io/11it-lf06/) · [Mitmachen](CONTRIBUTING.md) · [Kommentare lesen und schreiben](https://github.com/orim03/11it-lf06/issues/1) · [Aufgabe melden](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml)
+[**Aufgabenmappe öffnen**](https://orim03.github.io/11it-lf06/?v=3) · [Aufgabe ergänzen](https://github.com/orim03/11it-lf06/issues/new?template=aufgabe.yml) · [Alle Beiträge](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+sort%3Aupdated-desc) · [Kurzanleitung](CONTRIBUTING.md)
+
+**Lösung teilen** geht in drei Schritten. Öffne eine Aufgabe auf der Website, klicke auf **Lösung teilen** und schicke deinen Text oder Anhang über GitHub ab. Der Titel ist vorausgefüllt. Du brauchst nur ein GitHub-Konto. Bitte entferne Namen und persönliche Daten vor dem Hochladen. Beiträge sind sofort öffentlich. Die Übernahme in die Aufgabenordner erfolgt nach Prüfung.
 
 Wir sammeln die Aufgaben aus dem Schuljahr 2026/27. Mit der Checkliste kannst du abgleichen, welche Unterlagen du bereits hast. Deine Häkchen bleiben im jeweiligen Browser. Über „Liste drucken“ kannst du die gefilterte Ansicht auch als PDF sichern.
 
