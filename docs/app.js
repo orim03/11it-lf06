@@ -38,25 +38,95 @@ function link(text, path) {
   return a;
 }
 
-// Only link to GitHub issue numbers. Never embed unreviewed content or attachments.
-let contributions = [];
-function showContributions() {
-  const proposals = contributions.filter(i => i.title.startsWith('[Fehlt]') && i.state === 'open');
-  $('#proposals').textContent = 'Neue Aufgaben' + (proposals.length ? ' (' + proposals.length + ')' : '');
-  for (const container of list.querySelectorAll('[data-posts]')) {
-    const matches = contributions.filter(i => i.title.startsWith('[' + container.dataset.posts + ']'));
-    container.replaceChildren(...matches.slice(0, 5).map(i =>
-      link('Beitrag #' + i.number, '/issues/' + i.number)));
-  }
+let original = [];
+let synced = false;
+
+async function refresh() {
+  const button = $('#refresh');
+  if (button.disabled) return;
+  button.disabled = true;
+  $('#sync').textContent = 'Klassenbeiträge werden geladen …';
+  try {
+    const issues = [];
+    let page = 1;
+    while (true) {
+      const url = 'https://api.github.com/repos/orim03/11it-lf06/issues?state=open&per_page=100&sort=updated&page=' + page;
+      const response = await fetch(url, {credentials: 'omit', referrerPolicy: 'no-referrer',
+        cache: 'no-cache', signal: AbortSignal.timeout(12000)});
+      if (!response.ok) throw Error('GitHub');
+      const data = await response.json();
+      issues.push(...data);
+      if (data.length < 100) break;
+      page++;
+    }
+    const updated = collectTasks(original, issues);
+    updated.sort((a,b) => Number(!!b.issue) - Number(!!a.issue));
+    tasks = updated;
+    synced = true;
+    const prev = group.value;
+    group.replaceChildren(new Option('Alle Themen', ''));
+    for (const name of new Set(tasks.map(t => t.group))) group.add(new Option(name, name));
+    if (tasks.some(t => t.group === prev)) group.value = prev;
+    $('#sync').textContent = '';
+    const newTarget = location.hash.startsWith('#K-') && !document.getElementById(location.hash.slice(1));
+    render();
+    if (newTarget) jump();
+  } catch {
+    $('#sync').textContent = 'Beiträge konnten nicht aktualisiert werden. Öffne „Alle Beiträge“ auf GitHub.';
+  } finally { button.disabled = false; }
 }
 
-async function loadContributions() {
-  const response = await fetch('https://api.github.com/repos/orim03/11it-lf06/issues?state=all&sort=updated&per_page=100',
-    {credentials: 'omit', referrerPolicy: 'no-referrer'});
-  if (!response.ok) return;
-  const data = await response.json();
-  contributions = data.filter(i => !i.pull_request && Number.isSafeInteger(i.number) && typeof i.title === 'string');
-  showContributions();
+function editTask(t) {
+  const fields = editableFields(t);
+  const picker = $('#field');
+  $('#editName').textContent = t.id + ' · ' + t.title;
+  picker.replaceChildren(...fields.map(([name, , label], i) => new Option(label || name, i)));
+  picker.value = '1';
+  picker.onchange = () => {
+    const [name, text] = fields[Number(picker.value)];
+    $('#before').textContent = text;
+    const title = '[' + t.id + '] Änderung · ' + name;
+    $('#editLink').href = repo + '/issues/new?' + new URLSearchParams({
+      template:'aenderung.yml', title, ersatz:text
+    });
+  };
+  picker.onchange();
+  $('#edit').showModal();
+}
+
+function sourcePanel(t) {
+  const source = build('div', '', 'source');
+  if (t.issue) {
+    source.append(link('Originalbeitrag auf GitHub', '/issues/' + t.issue),
+      build('small', 'Eingestellt am ' + t.date + ' · Aus der Klasse, noch ungeprüft.'));
+  } else {
+    const a = build('a', 'Kursmappe öffnen');
+    a.href = 'https://start.schulportal.hessen.de/meinunterricht.php?a=sus_view&id=4105';
+    a.target = '_blank';
+    a.rel = 'noopener noreferrer';
+    a.append(icon('arrow'));
+    source.append(build('strong', 'Quelle · ' + t.date + ' · KI-Zusammenfassung'),
+      build('p', t.source), a,
+      build('small', 'Zuerst im Schulportal anmelden. Dann „mein Unterricht“ → Lernfeld 06 → Historie → ' + t.date + '.'));
+  }
+  for (const number of t.revisions) source.append(link('Änderung #' + number, '/issues/' + number));
+  return source;
+}
+
+function solutionPanel(t) {
+  const panel = build('section', '', 'solutions');
+  panel.append(build('strong', 'Lösungen der Klasse'));
+  if (!t.solutions.length) panel.append(build('small', synced ?
+    'Noch keine Lösung geteilt.' : 'Beiträge direkt auf GitHub prüfen.'));
+  for (const item of t.solutions) {
+    const post = build('div', '', 'solution');
+    post.append(link('Lösung #' + item.number + ' · Dateien und Kommentare', '/issues/' + item.number));
+    if (item.text) post.append(build('p', item.text));
+    panel.append(post);
+  }
+  for (const number of t.proposals) panel.append(link('Vorschlag #' + number, '/issues/' + number));
+  panel.append(link('Alle Beiträge zur Aufgabe', '/issues?q=is%3Aissue+%22' + t.id + '%22+in%3Atitle'));
+  return panel;
 }
 
 function row(t) {
@@ -93,17 +163,22 @@ function row(t) {
     const boxes = list.querySelectorAll('input');
     (boxes[index] || boxes[index - 1] || $('[aria-pressed=true]')).focus({preventScroll:true});
   };
-  const share = build('div', '', 'share');
+  const actions = build('div', '', 'actions');
+  const results = solutionPanel(t);
+  const number = t.solutions.length;
+  const count = build('button', synced ? number + (number === 1 ? ' Lösung' : ' Lösungen') : 'Lösungen', number ? 'available' : 'empty');
+  count.onclick = () => {
+    expand(true);
+    results.scrollIntoView({block:'nearest'});
+  };
+  const edit = build('button', 'Bearbeiten');
+  edit.onclick = () => editTask(t);
   const submit = link('Lösung teilen', '/issues/new?template=loesung.yml&title=' +
     encodeURIComponent('[' + t.id + '] Lösung · ' + t.title));
   submit.className = 'contribute';
-  const posts = build('div', '', 'posts');
-  posts.dataset.posts = t.id;
-  share.append(submit,
-    link('Beiträge ansehen', '/issues?q=is%3Aissue+%22' + t.id + '%22+in%3Atitle'),
-    build('small', 'Mit GitHub-Konto schreiben oder eine Datei anhängen. Alles ist öffentlich. Bitte vorher Namen und persönliche Daten entfernen.'),
-    posts);
-  detail.append(share, build('p', t.id + ' · ' + t.note));
+  submit.setAttribute('aria-label', 'Lösung teilen für ' + t.id);
+  actions.append(count, submit, edit);
+  detail.append(results, sourcePanel(t), build('p', t.id + ' · ' + t.note));
   if (t.steps) {
     const steps = build('ul');
     for (const [label, body] of t.steps) {
@@ -123,10 +198,8 @@ function row(t) {
     }
     detail.append(table);
   }
-  detail.append(
-    link('Aufgabenordner', '/tree/main/aufgaben/' + t.id + '-' + t.slug),
-    link('Hinweis geben', '/issues/new?template=hinweis.yml&title=%5B' + t.id + '%5D%20Hinweis'));
-  el.append(box, toggle, detail);
+  if (!t.issue) detail.append(link('Aufgabenordner', '/tree/main/aufgaben/' + t.id + '-' + t.slug));
+  el.append(box, toggle, actions, detail);
   return el;
 }
 
@@ -137,10 +210,10 @@ function render() {
   $('#percent').textContent = Math.round(count / tasks.length * 100) + ' %';
   $('progress').max = tasks.length;
   $('progress').value = count;
-  const tests = {all: () => true, todo: t => !done(t), done, question: t => t.open};
+  const tests = {all: () => true, solved: t => t.solutions.length > 0, todo: t => !done(t), done, question: t => t.open};
   const query = search.value.toLowerCase().trim().split(/\s+/);
   const result = tasks.filter(t => (!group.value || group.value === t.group) &&
-    query.every(q => [t.title, t.note, t.kind, t.date, t.group, t.id,
+    query.every(q => [t.title, t.note, t.source, t.kind, t.date, t.group, t.id,
       ...(t.steps || []).flat(), ...(t.table || []).flat()].join(' ').toLowerCase().includes(q)));
   for (const btn of filters) {
     btn.setAttribute('aria-pressed', String(btn.dataset.filter === selection));
@@ -161,10 +234,10 @@ function render() {
   if (!list.querySelector('article')) {
     const reset = build('button', 'Alle anzeigen');
     reset.onclick = () => {selection = 'all'; group.value = ''; search.value = ''; render();};
-    list.append(build('p', 'Keine passenden Einträge.', 'help'), reset);
+    list.append(build('p', selection === 'solved' ? 'Für diese Auswahl gibt es noch keine geteilte Lösung.' : 'Keine passenden Einträge.', 'help'), reset);
   }
   $('#printBtn').disabled = !list.querySelector('article');
-  showContributions();
+  $('[data-filter=solved]').disabled = !synced;
 }
 
 function jump() {
@@ -178,9 +251,11 @@ function jump() {
 }
 
 async function start() {
-  const res = await fetch('aufgaben.json?v=2', {cache: 'no-cache'});
+  const res = await fetch('aufgaben.json?v=4', {cache: 'no-cache'});
   if (!res.ok) throw Error('Daten fehlen');
-  tasks = await res.json();
+  original = await res.json();
+  tasks = collectTasks(original, []);
+  $('#refresh').onclick = refresh;
   for (const name of new Set(tasks.map(t => t.group))) group.add(new Option(name, name));
   search.oninput = group.onchange = render;
   for (const btn of filters) btn.onclick = () => {selection = btn.dataset.filter; render();};
@@ -188,11 +263,8 @@ async function start() {
   window.addEventListener('hashchange', jump);
   render();
   jump();
-  // The checklist and direct GitHub links work even if the public API is unavailable.
-  loadContributions().catch(() => {});
-  window.addEventListener('pageshow', event => {
-    if (event.persisted) loadContributions().catch(() => {});
-  });
+  refresh();
+  window.addEventListener('pageshow', event => { if (event.persisted) refresh(); });
 }
 start().catch(() => list.replaceChildren(build('p', 'Die Liste konnte nicht geladen werden.'),
   link('Aufgaben auf GitHub ansehen', '/tree/main/aufgaben')));

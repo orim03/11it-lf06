@@ -11,11 +11,11 @@ for (const t of tasks) {
   assert.match(t.slug, /^[a-z0-9-]+$/);
   assert.match(t.date, /^\d{2}\.\d{2}\.\d{4}$/);
   assert.equal(typeof t.open, 'boolean');
-  for (const key of ['group', 'title', 'note', 'kind']) assert.ok(typeof t[key] === 'string' && t[key].trim());
+  for (const key of ['group', 'title', 'note', 'kind', 'source']) assert.ok(typeof t[key] === 'string' && t[key].trim());
   const file = 'aufgaben/' + t.id + '-' + t.slug + '/README.md';
   assert.ok(existsSync(file), 'Ordner fehlt für ' + t.id);
   const markdown = readFileSync(file, 'utf8');
-  for (const text of [t.title, t.note, ...(t.steps || []).flat()]) {
+  for (const text of [t.title, t.source, t.note, ...(t.steps || []).flat()]) {
     assert.ok(markdown.includes(text), 'Text prüfen bei ' + t.id);
   }
   for (const row of t.table || []) {

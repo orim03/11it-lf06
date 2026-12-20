@@ -28,6 +28,12 @@ Im interaktiven Blatt soll ein Team 42 IT-Arbeitsplätze in 16 statt 20 Arbeitst
 | H | Schulung | 2 | F |
 | I | Projekt übergeben | 1 | G, H |
 
+## Quelle der KI-Zusammenfassung
+
+[Schulportal · Kursmappe LF 06](https://start.schulportal.hessen.de/meinunterricht.php?a=sus_view&id=4105) · 26.08.2026 · 1.–2. Stunde · „Übung Netzplan“ → „Block1_Projektplanung_Netzplan.html“, Phasen 1–4 und Zusatzbedingung. Damalige Abgabefrist bis 02.09.
+
+Melde dich bei Bedarf zuerst im Schulportal an. Öffne unter „mein Unterricht“ die Historie von Lernfeld 06 und suche nach dem Datum.
+
 ## Beiträge
 
 [**Lösung teilen**](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-05%5D%20L%C3%B6sung%20%C2%B7%20Projektplanung%20mit%20Netzplan%20%C2%B7%20Block%201) · [Beiträge ansehen](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+%22LF-05%22+in%3Atitle) · [Kurzanleitung](../../CONTRIBUTING.md) · [Zur Checkliste](https://orim03.github.io/11it-lf06/?v=3#LF-05)

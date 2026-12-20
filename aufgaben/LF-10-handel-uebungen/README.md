@@ -13,6 +13,12 @@ Das Übungsblatt enthält sechs getrennte Fälle. Die Buchstaben entsprechen dem
 - **e · Handelsspanne** — Wie groß ist die prozentuale Handelsspanne bei 120 € Bezugspreis und 180 € Verkaufspreis?
 - **f · Preisaktion** — Ein Mantel kostete vor der 20-prozentigen Preissenkung 300 €. Ursprünglich betrug die Handelsspanne 40 %, die Handlungskosten lagen bei 30 %. Bestimme den verbleibenden Gewinn in Prozent.
 
+## Quelle der KI-Zusammenfassung
+
+[Schulportal · Kursmappe LF 06](https://start.schulportal.hessen.de/meinunterricht.php?a=sus_view&id=4105) · 28.10.2026 · 3.–4. Stunde · „Kalkulation im Handel“ → „Kalkulation im Handel Übungen.pdf“, S. 1, Aufgaben a–f.
+
+Melde dich bei Bedarf zuerst im Schulportal an. Öffne unter „mein Unterricht“ die Historie von Lernfeld 06 und suche nach dem Datum.
+
 ## Beiträge
 
 [**Lösung teilen**](https://github.com/orim03/11it-lf06/issues/new?template=loesung.yml&title=%5BLF-10%5D%20L%C3%B6sung%20%C2%B7%20Handelskalkulation%20%C3%BCben) · [Beiträge ansehen](https://github.com/orim03/11it-lf06/issues?q=is%3Aissue+%22LF-10%22+in%3Atitle) · [Kurzanleitung](../../CONTRIBUTING.md) · [Zur Checkliste](https://orim03.github.io/11it-lf06/?v=3#LF-10)
