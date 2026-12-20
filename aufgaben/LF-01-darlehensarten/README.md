@@ -2,7 +2,7 @@
 
 12.08.2026 · Darlehen · Thema · **Zu klären**
 
-Zur Wiederholung der Darlehensarten ist kein eigener Arbeitsauftrag vermerkt. Gab es dazu ein separates Blatt?
+Für die Wiederholung der Darlehensarten ist weder ein Arbeitsblatt noch eine bestimmte Teilaufgabe angegeben. Prüft eure Mitschriften vom 12. August.
 
 ## Beiträge
 

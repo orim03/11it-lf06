@@ -1,8 +1,8 @@
 # LF-12 · Kalkulationsschema anwenden
 
-11.11.2026 · Handelskalkulation · Übung
+11.11.2026 · Handelskalkulation · Übung · **Zu klären**
 
-Zur Übersicht kam eine Übung hinzu. Welche Rechnungen gehören zu diesem Termin und welche zum Oktoberblatt?
+Die dreiseitige Übersicht ergänzt das Monitorbeispiel um Prozentrechnung, Kalkulationszuschlag, Faktor, Handelsspanne, Preisuntergrenzen sowie Vorwärts-, Rückwärts- und Differenzkalkulation. Die im Unterricht erwähnte Übung steht nicht im Anhang. Bitte ergänzt den Fall aus euren Notizen.
 
 ## Beiträge
 

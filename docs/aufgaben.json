@@ -7,7 +7,7 @@
     "kind": "Thema",
     "open": true,
     "slug": "darlehensarten",
-    "note": "Zur Wiederholung der Darlehensarten ist kein eigener Arbeitsauftrag vermerkt. Gab es dazu ein separates Blatt?"
+    "note": "Für die Wiederholung der Darlehensarten ist weder ein Arbeitsblatt noch eine bestimmte Teilaufgabe angegeben. Prüft eure Mitschriften vom 12. August."
   },
   {
     "id": "LF-02",
@@ -15,9 +15,9 @@
     "group": "Darlehen",
     "title": "Darlehensarten und Kreditsicherheiten",
     "kind": "Übung",
-    "open": false,
+    "open": true,
     "slug": "darlehenssicherung",
-    "note": "Suche die Übungen zu Darlehensarten und ihrer Absicherung. Welche Fälle oder Aufgabennummern habt ihr bearbeitet?"
+    "note": "Geübt wurden Darlehensformen und die Absicherung von Krediten. Der Anhang enthält ein Interview über KI, keine Darlehensrechnungen. Welche Übungsfälle ihr lösen solltet, bleibt offen."
   },
   {
     "id": "LF-03",
@@ -27,7 +27,99 @@
     "kind": "Hausaufgabe",
     "open": false,
     "slug": "netzplan-einstieg",
-    "note": "Als Einstieg war eine digitale Pinnwand verlinkt. Prüfe, ob du dazu eine Übersicht oder Notizen angelegt hast."
+    "note": "Auf der verlinkten Pinnwand geht es um die Umstellung der Textverarbeitung auf EDV. Für die Zeitplanung sind 13 Vorgänge vorgegeben.",
+    "steps": [
+      [
+        "Balkendiagramm",
+        "Wähle ein geeignetes Programm und stelle den Ablauf als Balkendiagramm dar. Nutze die Dauern und Abhängigkeiten aus der Tabelle. Im Diagramm sollen Anfang, Ende, parallele Arbeiten und Gesamtdauer erkennbar sein."
+      ]
+    ],
+    "table": [
+      [
+        "Nr.",
+        "Schritt",
+        "Tage",
+        "Nach Nr."
+      ],
+      [
+        "1",
+        "Grundsatzentscheidung",
+        "2",
+        "–"
+      ],
+      [
+        "2",
+        "Angebote anfragen",
+        "14",
+        "1"
+      ],
+      [
+        "3",
+        "Team informieren",
+        "1",
+        "1"
+      ],
+      [
+        "4",
+        "Gerät 1 prüfen",
+        "1",
+        "2"
+      ],
+      [
+        "5",
+        "Gerät 2 prüfen",
+        "2",
+        "2"
+      ],
+      [
+        "6",
+        "Gerät 3 prüfen",
+        "1",
+        "2"
+      ],
+      [
+        "7",
+        "Anbieter wählen",
+        "1",
+        "4, 5, 6"
+      ],
+      [
+        "8",
+        "Lieferung",
+        "5",
+        "7"
+      ],
+      [
+        "9",
+        "Raum bestimmen",
+        "2",
+        "7"
+      ],
+      [
+        "10",
+        "Elektrik vorbereiten",
+        "2",
+        "9"
+      ],
+      [
+        "11",
+        "Rechner aufstellen",
+        "1",
+        "8, 10"
+      ],
+      [
+        "12",
+        "Team schulen",
+        "7",
+        "3, 11"
+      ],
+      [
+        "13",
+        "Betrieb aufnehmen",
+        "1",
+        "12"
+      ]
+    ]
   },
   {
     "id": "LF-04",
@@ -37,7 +129,83 @@
     "kind": "Abgabe",
     "open": false,
     "slug": "netzplan-knoten",
-    "note": "Zur Übung gab es ein Aufgabenblatt und eine Knotenübersicht. Gleiche deine Unterlagen mit der ersten Netzplan-Abgabe vom 19. August ab."
+    "note": "Plane den Bau einer Spezialmaschine. Die Knotenübersicht erklärt Vorgangsnummer, Dauer, früheste und späteste Anfangs- und Endtermine sowie Gesamtpuffer und freien Puffer.",
+    "steps": [
+      [
+        "a · Balkendiagramm",
+        "Zeichne den zeitlichen Ablauf der neun Arbeitsschritte in Wochen."
+      ],
+      [
+        "b · Netzplan",
+        "Stelle dasselbe Projekt mit Knoten und Abhängigkeiten als Netzplan dar."
+      ],
+      [
+        "c · Vier Änderungen",
+        "Beurteile die Auswirkungen auf den Projektverlauf jeweils ausgehend vom ursprünglichen Plan. Prüfe getrennt, was passiert, wenn Schritt 4 um zwei oder um drei Wochen länger dauert, Schritt 5 eine Woche länger braucht oder Schritt 3 eine Woche früher fertig ist."
+      ]
+    ],
+    "table": [
+      [
+        "Nr.",
+        "Schritt",
+        "Wochen",
+        "Nach Nr."
+      ],
+      [
+        "1",
+        "Planen",
+        "3",
+        "–"
+      ],
+      [
+        "2",
+        "Material besorgen",
+        "2",
+        "1"
+      ],
+      [
+        "3",
+        "Teil A herstellen",
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "Teil B herstellen",
+        "1",
+        "2"
+      ],
+      [
+        "5",
+        "Funktion testen",
+        "1",
+        "3, 4"
+      ],
+      [
+        "6",
+        "Ausliefern",
+        "1",
+        "5"
+      ],
+      [
+        "7",
+        "Montieren",
+        "2",
+        "6"
+      ],
+      [
+        "8",
+        "Probelauf",
+        "1",
+        "7"
+      ],
+      [
+        "9",
+        "Abnehmen",
+        "1",
+        "8"
+      ]
+    ]
   },
   {
     "id": "LF-05",
@@ -47,7 +215,99 @@
     "kind": "Abgabe",
     "open": false,
     "slug": "netzplan-block-1",
-    "note": "Zur Übung gehörte ein interaktives Arbeitsblatt. Die damalige Abgabe lief vom 26. August bis zum 2. September. Prüfe deine gespeicherten Ergebnisse."
+    "note": "Im interaktiven Blatt soll ein Team 42 IT-Arbeitsplätze in 16 statt 20 Arbeitstagen einrichten. Der Auftrag ist 68.000 € wert. Pro Tag Verspätung fallen 2.500 € an. C, E und G beanspruchen jeweils beide verfügbaren Techniker.",
+    "steps": [
+      [
+        "Phase 1 · Projektprobleme",
+        "Sammelt am Beispiel von BER und Elbphilharmonie mindestens vier Gründe für Verzögerungen. Ordnet mit Begründung zu, welche davon bessere Netzplanung hätte verhindern können."
+      ],
+      [
+        "Phase 2 · Ausgangslage",
+        "Berechnet den kritischen Pfad und die Puffer von C, D und G. Notiert vorab, wo ihr Zeit gewinnen würdet und warum."
+      ],
+      [
+        "Phase 3 · Optionen vergleichen",
+        "Prüft die fünf Optionen einzeln und begründet, welche keine Zeit spart. B per Express spart 2 Tage für 3.400 €. Ein zusätzliches Team bei E spart 2 Tage für 2.800 €. Wochenendarbeit bei F spart 1 Tag für 1.200 €. Für H ist ein Webinar parallel zu G mit 1 Tag Ersparnis ohne Mehrkosten, aber mit Qualitätsrisiko vorgesehen. Externe Image-Erstellung bei D spart 2 Tage für 1.900 €."
+      ],
+      [
+        "Phase 3 · Neu planen",
+        "Wählt Maßnahmen, berechnet nach jeder Änderung die Dauer und den kritischen Pfad neu und prüft die Personalbelegung. Dokumentiert den Rechenweg für jeden Vorgang. Vergleicht Mehrkosten mit der Vertragsstrafe."
+      ],
+      [
+        "Phase 3 · Entscheidung",
+        "Fasst in genau drei Sätzen für die Geschäftsführung zusammen, ob der Termin hält, welche Kosten entstehen und welches Risiko bleibt."
+      ],
+      [
+        "Phase 3 · Zusatz",
+        "Erreicht den Zieltermin mit höchstens 6.000 € Mehrkosten. Begründet das eingegangene Risiko."
+      ],
+      [
+        "Phase 4 · Auswertung",
+        "Haltet zu jedem anderen Team einen überzeugenden Punkt und eine Rückfrage fest. Vergleicht günstigere Lösungen und deren Nachteile. Formuliert drei Merksätze, nennt je Person ein anonymisiertes Betriebsbeispiel mit Entscheidungsweg und Kundeninformation und bewertet eure erste Vermutung. Sichert euer Lernprodukt als Download oder PDF."
+      ]
+    ],
+    "table": [
+      [
+        "ID",
+        "Arbeitspaket",
+        "Tage",
+        "Nach"
+      ],
+      [
+        "A",
+        "Start und Anforderungen",
+        "2",
+        "–"
+      ],
+      [
+        "B",
+        "Hardware beschaffen",
+        "6",
+        "A"
+      ],
+      [
+        "C",
+        "Verkabelung vorbereiten",
+        "4",
+        "A"
+      ],
+      [
+        "D",
+        "Systemabbild testen",
+        "3",
+        "A"
+      ],
+      [
+        "E",
+        "Geräte installieren",
+        "5",
+        "B, C"
+      ],
+      [
+        "F",
+        "Image verteilen und konfigurieren",
+        "4",
+        "D, E"
+      ],
+      [
+        "G",
+        "Daten übertragen",
+        "3",
+        "E"
+      ],
+      [
+        "H",
+        "Schulung",
+        "2",
+        "F"
+      ],
+      [
+        "I",
+        "Projekt übergeben",
+        "1",
+        "G, H"
+      ]
+    ]
   },
   {
     "id": "LF-06",
@@ -57,27 +317,107 @@
     "kind": "Übung",
     "open": true,
     "slug": "netzplan-fortsetzung",
-    "note": "War dies die Fortsetzung von Block 1 oder eine zusätzliche Übung? Vergleicht eure Aufzeichnungen, bevor ihr denselben Netzplan zweimal einordnet."
+    "note": "Für den 2. September ist eine weitere Netzplanübung eingetragen. An diesem Tag endete auch die Abgabefrist von LF-05. Es liegt kein eigenes Blatt vor, das eine zusätzliche Aufgabe bestätigt."
   },
   {
     "id": "LF-07",
     "date": "16.09.2026",
     "group": "Projektkosten",
     "title": "Kosten im IT-Betrieb",
-    "kind": "Thema",
-    "open": true,
+    "kind": "Übung",
+    "open": false,
     "slug": "it-betrieb",
-    "note": "Im Kurs gab es Material zu Projektkosten. Welche Kostenarten oder Rechenbeispiele habt ihr dazu festgehalten?"
+    "note": "Projektkosten für die Einrichtung von 24 Arbeitsplätzen. Das Arbeitsblatt enthält A1 bis A3. Die Zeiten der Vorgänge stehen in der Tabelle.",
+    "steps": [
+      [
+        "A1 · Kosten einordnen",
+        "Erstellt zu zweit eine Tabelle. Entscheidet für jeden Posten, ob er direkt zurechenbar oder Gemeinkosten ist und ob er fix oder variabel ist. Begründet jeweils knapp. Die sechs Fälle sind 24 Projekt-Notebooks, Buchhaltungsgehalt, Fahrzeugleasing, Kraftstoff für Kundenfahrten, jährliche Ticketsoftware-Lizenz und 40 Stunden Konfiguration."
+      ],
+      [
+        "A2 · Stundensätze",
+        "Ermittelt für Technik und Beratung jeweils die Kosten je produktiver Stunde auf Cent und den Verrechnungssatz auf volle Euro. Die Jahresgehälter sind 42.000 € und 58.000 €, dazu 21 % Arbeitgeberanteil. Zieht von 2.080 Stunden jeweils 30 Urlaubs-, 10 Feier- und 8 Krankheitstage à 8 Stunden ab. Rechnet mit 80 % produktiver Anwesenheit, 50 % Gemeinkosten und 10 % Gewinn."
+      ],
+      [
+        "A2 · Zusatzfrage",
+        "Welcher Prozentsatz der bezahlten Jahresstunden lässt sich tatsächlich abrechnen?"
+      ],
+      [
+        "A3 · Kostentabelle",
+        "Berechne für A bis F die Personalkosten mit den Kostensätzen aus A2 und separat die Beträge mit den Verrechnungssätzen. Bilde jeweils die Summe. Erkläre in zwei Sätzen, wozu die beiden Ergebnisse dienen."
+      ]
+    ],
+    "table": [
+      [
+        "ID",
+        "Arbeitspaket",
+        "Bereich",
+        "Stunden"
+      ],
+      [
+        "A",
+        "Bedarf klären",
+        "Beratung",
+        "8"
+      ],
+      [
+        "B",
+        "Angebot abstimmen",
+        "Beratung",
+        "4"
+      ],
+      [
+        "C",
+        "Einkauf und Wareneingang",
+        "Technik",
+        "6"
+      ],
+      [
+        "D",
+        "Clients einrichten",
+        "Technik",
+        "40"
+      ],
+      [
+        "E",
+        "Netz und Tests",
+        "Technik",
+        "12"
+      ],
+      [
+        "F",
+        "Einweisung und Übergabe",
+        "Beratung",
+        "6"
+      ]
+    ]
   },
   {
     "id": "LF-08",
     "date": "23.09.2026",
     "group": "Projektkosten",
     "title": "Ein Angebot kalkulieren",
-    "kind": "Thema",
-    "open": true,
+    "kind": "Übung",
+    "open": false,
     "slug": "angebotskalkulation",
-    "note": "Für den zweiten Teil zu Projektkosten war eine Unterlage zur Angebotskalkulation hinterlegt. Gab es dafür eine eigene Rechnung oder Tabelle?"
+    "note": "Kalkuliert das Angebot für 24 Arbeitsplätze. Das zweite Blatt gibt eigene Lohnsätze vor. Verwendet hierfür 58 Technikstunden zu je 37,50 € und 18 Beratungsstunden zu je 52 €.",
+    "steps": [
+      [
+        "B1 · Angebot",
+        "Ermittelt Materialeinzelkosten und Fertigungslöhne. Setzt 24 Notebooks à 780 €, 24 Docks à 145 €, zwei Switches à 640 € sowie 420 € Kleinteile an. Kalkuliert bis zum Listenverkaufspreis und weist Umsatzsteuer und Bruttosumme aus."
+      ],
+      [
+        "B1 · Rechengrößen",
+        "Die Gemeinkostenzuschläge betragen 8 % für Material, 45 % für Fertigung, 9 % für Verwaltung und 6 % für Vertrieb. Berücksichtigt 10 % Gewinn, 2 % Skonto, 5 % Rabatt und 19 % Umsatzsteuer."
+      ],
+      [
+        "B2 · Budgetgrenze",
+        "Rechnet von maximal 45.000 € brutto zurück zu den erlaubten Herstellkosten. Ermittelt die Differenz zu B1. Schlagt drei Möglichkeiten zur Kostensenkung vor und bewertet jede in einem Satz."
+      ],
+      [
+        "B3 · Zusatzaufgabe",
+        "Bei Zahlung innerhalb von acht Tagen wird Skonto genutzt. Ermittelt den Überweisungsbetrag und vergleicht den tatsächlichen Gewinn mit dem geplanten."
+      ]
+    ]
   },
   {
     "id": "LF-09",
@@ -85,9 +425,9 @@
     "group": "Projektkosten",
     "title": "Projektkosten kalkulieren",
     "kind": "Hausaufgabe",
-    "open": false,
+    "open": true,
     "slug": "projektkalkulation",
-    "note": "Zur Kalkulation war ein Video verlinkt. Klärt, ob dazu ein Rechenweg, eine Zusammenfassung oder nur das Ansehen vorgesehen war."
+    "note": "Der Hausaufgabenlink unter Projektkalkulation führt zu einem Video von Christian Stöcker über die Macht und Ziele von Tech-Unternehmern. Ein konkreter Arbeitsauftrag dazu fehlt. Klärt, ob der Link zum Thema gehört und ob schriftliche Ergebnisse erwartet wurden."
   },
   {
     "id": "LF-10",
@@ -97,17 +437,43 @@
     "kind": "Übung",
     "open": false,
     "slug": "handel-uebungen",
-    "note": "Im Kurs lag ein Übungsblatt zur Kalkulation im Handel. Vergleicht die bearbeiteten Teilaufgaben und eure Rechenwege."
+    "note": "Das Übungsblatt enthält sechs getrennte Fälle. Die Buchstaben entsprechen dem Blatt vom 28. Oktober.",
+    "steps": [
+      [
+        "a · Laptop",
+        "Ermittle den Netto-Angebotspreis. Der Listeneinkaufspreis beträgt 500 €, der Lieferantenrabatt 20 %. Es gibt keine Bezugskosten. Berücksichtige 12 % Handlungskosten, 18 % Gewinn und 8 % Kundenrabatt."
+      ],
+      [
+        "b · Anzüge",
+        "Berechne den Netto-Listenverkaufspreis für 300 Anzüge à 200 € im Einkauf. Der Hersteller gewährt 15 % Rabatt und 3 % Skonto. Die Bezugskosten betragen zusammen 225 €. Kalkuliere 22 % Handlungskosten, 18 % Gewinn, 12 % Kundenrabatt und 2 % Kundenskonto."
+      ],
+      [
+        "c · Füller",
+        "Gesucht ist der Barverkaufspreis pro Stück. Rechne mit 30 € Bareinkauf, 0,20 € Bezugskosten, 28 % Handlungskosten und 10 % Gewinn."
+      ],
+      [
+        "d · Kartons",
+        "Ermittle Bar- und Listenverkaufspreis je Karton bei 300 Stück à 10 €. Lieferantenseitig gelten 15 % Rabatt und 3 % Skonto, Bezugskosten entfallen. Setze 15 % Handlungskosten und 18 % Gewinn an. Kunden erhalten 10 % Rabatt und 2 % Skonto."
+      ],
+      [
+        "e · Handelsspanne",
+        "Wie groß ist die prozentuale Handelsspanne bei 120 € Bezugspreis und 180 € Verkaufspreis?"
+      ],
+      [
+        "f · Preisaktion",
+        "Ein Mantel kostete vor der 20-prozentigen Preissenkung 300 €. Ursprünglich betrug die Handelsspanne 40 %, die Handlungskosten lagen bei 30 %. Bestimme den verbleibenden Gewinn in Prozent."
+      ]
+    ]
   },
   {
     "id": "LF-11",
     "date": "04.11.2026",
     "group": "Handelskalkulation",
     "title": "Kalkulationsschema im Handel",
-    "kind": "Thema",
+    "kind": "Material",
     "open": true,
     "slug": "handel-schema",
-    "note": "Für diesen Termin ist eine Übersicht zur Kalkulation hinterlegt. Prüft, ob ihr das vorherige Blatt fortgesetzt oder ein neues Schema erstellt habt."
+    "note": "Die einseitige Übersicht zeigt am Monitorbeispiel 17 Positionen vom Listeneinkaufspreis bis zum Bruttoverkaufspreis. Sie nennt die Prozentbasis für Vorwärts- und Rückwärtsrechnung. Eine weitere Aufgabe ist darin nicht ausgewiesen."
   },
   {
     "id": "LF-12",
@@ -115,9 +481,9 @@
     "group": "Handelskalkulation",
     "title": "Kalkulationsschema anwenden",
     "kind": "Übung",
-    "open": false,
+    "open": true,
     "slug": "handel-anwendung",
-    "note": "Zur Übersicht kam eine Übung hinzu. Welche Rechnungen gehören zu diesem Termin und welche zum Oktoberblatt?"
+    "note": "Die dreiseitige Übersicht ergänzt das Monitorbeispiel um Prozentrechnung, Kalkulationszuschlag, Faktor, Handelsspanne, Preisuntergrenzen sowie Vorwärts-, Rückwärts- und Differenzkalkulation. Die im Unterricht erwähnte Übung steht nicht im Anhang. Bitte ergänzt den Fall aus euren Notizen."
   },
   {
     "id": "LF-13",
@@ -127,17 +493,61 @@
     "kind": "Hausaufgabe",
     "open": false,
     "slug": "nvidia",
-    "note": "Im Zusammenhang mit Qualitätsmanagement ging es um NVIDIA. Beurteile in eigenen Worten, wie viel Einfluss einzelne Personen auf Unternehmen und Aktienkurse haben sollten."
+    "note": "Der Unterrichtseintrag verbindet Qualitätsmanagement mit der Entwicklung von NVIDIA.",
+    "steps": [
+      [
+        "Stellungnahme",
+        "Beurteile, wie stark einzelne Personen die Entwicklung eines Unternehmens und seinen Börsenkurs beeinflussen dürfen. Eine bestimmte Textlänge ist im Portal nicht angegeben."
+      ]
+    ]
   },
   {
     "id": "LF-14",
     "date": "02.12.2026",
     "group": "Qualität & Gesellschaft",
     "title": "Qualität verstehen · QM-Block 1",
-    "kind": "Material",
-    "open": true,
+    "kind": "Übung",
+    "open": false,
     "slug": "qualitaet",
-    "note": "Der erste Block behandelt den Qualitätsbegriff. Ordne deine Bearbeitung hier ein. Der Block taucht am 16. Dezember erneut als Material auf."
+    "note": "QM-Block 1 wurde am 2. und 16. Dezember bereitgestellt. Aufgaben 1 bis 7 sind Basisaufträge. Bearbeitet sie der Reihe nach auf eigenem Papier und zeigt eure Rechenwege. Die mit E gekennzeichneten Teile sind Erweiterungen. Bei 25 Kanzlei-Arbeitsplätzen fehlte dreimal die Lohnsoftware, zwei Docks passten nicht und die Übergabe verschob sich ohne Nachricht um zwei Tage. Trotz guter Hardware wurde die Organisation kritisiert.",
+    "steps": [
+      [
+        "1 · Erste Einschätzung",
+        "Notiere vor der Lektüre die Probleme in Stichworten. Beurteile die gelieferte Qualität in zwei bis drei Sätzen und hebe deine erste Einschätzung für den Vergleich auf."
+      ],
+      [
+        "2 · Qualität im Betrieb",
+        "Erkläre den Qualitätsbegriff nach DIN EN ISO 9000 an einem eigenen Betriebsbeispiel. Ordne die vier Beschwerden jeweils mit einem Satz Begründung dem Produkt, dem Prozess oder der Dienstleistung zu. Belege mindestens zwei verletzte Merkmale der Servicequalität. E – Beurteile, ob Markengeräte allein gute Qualität ausmachen."
+      ],
+      [
+        "3 · Fehlerkosten",
+        "Berechne bei 68 € je Stunde auf Cent genau drei Varianten für die fehlende Software. A erfordert 10 Minuten Rückfrage insgesamt. B erfordert 20 Minuten Nachinstallation je betroffenem Gerät. C umfasst dieselbe Nachinstallation, eine Stunde Fahrt, 56 km zu je 0,45 € und 120 € Gutschrift. Bestimme B/A und C/A, vergleiche mit der 1-10-100-Regel und nenne zwei nicht monetäre Folgen von C."
+      ],
+      [
+        "4 · Kostenarten",
+        "Ordne Softwareschulung, Endprüfung, zweite Anfahrt, vor Auslieferung getauschte Docks, Entwicklung einer Bedarfscheckliste, Gutschrift, Eingangskontrolle, SLA-Vertragsstrafe und internes Neuaufspielen eines fehlerhaften Images den Gruppen Vorbeugung, Prüfung, interne oder externe Fehler zu. E – Empfiehl mit der 1-10-100-Regel, wo 5.000 € zusätzlich am meisten bewirken."
+      ],
+      [
+        "5 · QM und Qualitätssicherung",
+        "Grenze QM und Qualitätssicherung am Fall ab. Ordne die sieben Maßnahmen den QM-Grundsätzen zu. Es geht um regelmäßige Zielgespräche, Kundenfeedback, durchgängige Rollout-Prozesse, Lieferantenbewertung, prämierte Azubi-Ideen, Zeitauswertungen vor dem Systemwechsel und Vorbeugung nach Reklamationen."
+      ],
+      [
+        "5 · Dokumentation",
+        "Verteile Qualitätspolitik, Bestellprozess, leere und unterschriebene Prüfliste, Reaktionszeitziel unter vier Stunden und Übergabeprotokoll auf die vier Dokumentationsebenen. E – Erkläre, warum dieselbe Liste vor und nach dem Ausfüllen unterschiedlich eingeordnet wird."
+      ],
+      [
+        "6 · Zertifizierung",
+        "Ordne Vor-Ort-Audit, Überwachung, Bestandsaufnahme und Systemaufbau, Zertifikatserteilung, internes Audit mit Managementbewertung, Rezertifizierung und Dokumentenaudit zeitlich. Ist das QM mit dem Zertifikat abgeschlossen? E – Beurteile, ob ISO 9001 fehlerfreie Produkte garantiert."
+      ],
+      [
+        "7 · Stellungnahme",
+        "Schreibt zu zweit höchstens eine Seite für die Geschäftsführung. Ordnet die Probleme nach Qualitätsebene ein, verwendet die Zahlen aus Aufgabe 3 und wägt Nutzen und Grenzen von ISO 9001 ab. Für eine Ausschreibung ist ein QM-Nachweis nötig. Begründet eure Empfehlung. E – Ergänzt zwei messbare Qualitätsziele."
+      ],
+      [
+        "Selbstcheck",
+        "Gehe die Lernziele durch und vergleiche deine erste Bewertung mit deinem jetzigen Urteil."
+      ]
+    ]
   },
   {
     "id": "LF-15",
@@ -147,16 +557,88 @@
     "kind": "Thema",
     "open": true,
     "slug": "gesellschaft",
-    "note": "Der Gesprächsanlass steht in der Kursmappe. Ob es eine schriftliche Aufgabe dazu gab, ist offen."
+    "note": "Im Kurs wurde diskutiert, was eine lebenswerte Gesellschaft ausmacht. Eine schriftliche Aufgabenstellung oder ein Anhang ist für diesen Tag nicht eingetragen."
   },
   {
     "id": "LF-16",
     "date": "16.12.2026",
     "group": "Qualität & Gesellschaft",
     "title": "Fehler erkennen und beheben · QM-Block 2",
-    "kind": "Material",
-    "open": true,
+    "kind": "Übung",
+    "open": false,
     "slug": "fehler",
-    "note": "Im zweiten Block geht es um die systematische Fehlersuche und um Maßnahmen zur Behebung. Welche Teilaufgaben habt ihr bis zum Ende der Stunde bearbeitet?"
+    "note": "QM-Block 2 enthält fünf Basisaufträge auf eigenem Papier. Zeigt eure Rechenwege. E steht für Erweiterungen. Im dritten Quartal 2026 gab es bei 300 eingerichteten Arbeitsplätzen 120 Nacharbeitsfälle. Ab dem zweiten Quartal 2027 sollen mindestens 95 % der Rollouts ohne Nacharbeit gelingen.",
+    "steps": [
+      [
+        "1 · PDCA",
+        "Ordne acht Schritte den Phasen Plan, Do, Check und Act zu. Die Schritte sind erneute Messung nach vier Wochen, verbindliche Einführung der Liste, Quartalsanalyse, Test mit zwei Technikern, Abgleich mit der 5-%-Grenze, Festlegung des 95-%-Ziels, Schulung und ein neuer Versuch mit überarbeiteter Liste. E – Begründe den kleinen Pilotversuch."
+      ],
+      [
+        "2 · Pareto-Analyse",
+        "Sortiere die sieben Kategorien nach Häufigkeit. Erstelle eine Tabelle mit Rang, Kategorie, Anzahl, Prozentanteil und kumuliertem Anteil. Runde auf eine Nachkommastelle. Zeichne das Diagramm mit Lineal, beiden Achsen und 80-%-Linie. Begründe die Prioritäten und prüfe, ob Zubehör das Hauptproblem ist. E – Wiederhole die Rangfolge mit Gesamtkosten je Kategorie und erkläre den größten Unterschied."
+      ],
+      [
+        "3 · Ishikawa",
+        "Zeichne für fehlende Software oder Lizenzen ein Fischgrätendiagramm mit sechs M-Hauptästen. Ordne alle elf möglichen Ursachen zu, markiere die beiden wichtigsten und begründe deine Wahl."
+      ],
+      [
+        "3 · Ursachen für die Zuordnung",
+        "Es fehlen eine Bedarfscheckliste, Fachsoftwarewissen neuer Mitarbeitender, eine Nachinstallationsstatistik und Schulungen zum Deployment. Weitere Punkte sind Abbrüche bei großen Paketen, verspätete Lizenzschlüssel, Zeitdruck zum Jahresende, ein altes Basis-Image, nur mündlich weitergegebene Kundenwünsche, ein bloßer Starttest und instabiles Lager-WLAN."
+      ],
+      [
+        "4 · 5-Why",
+        "Bei drei Notebooks fehlt die Lohnsoftware. Ordne die Fakten zur Warum-Kette. Es gab keinen Listeneintrag für die Software, keine Vorlage zur Bedarfserfassung, nur die Standardinstallation und eine mündliche Anforderung. Bestimme Grundursache und 6M-Kategorie. Unterscheide Soforthilfe und dauerhafte Abhilfe. E – Prüfe, ob eine falsche Lieferung bereits die Diagnose Unzuverlässigkeit und einen Lieferantenwechsel rechtfertigt."
+      ],
+      [
+        "5 · Verbesserungsplan",
+        "Erstellt zu zweit auf höchstens einer Seite einen PDCA-Plan. Nennt Pareto-Zahlen, Grundursache, messbares Ziel und mindestens zwei Maßnahmen mit Zuständigkeiten und Terminen. Beschreibt den Pilotversuch, die Messgröße, den Messzeitpunkt und die Vergleichsbasis. Legt Schritte für Erfolg und Misserfolg fest. E – Begründet mit Aufgabe 2, ob verspätete Übergaben Vorrang haben sollten."
+      ],
+      [
+        "Selbstcheck",
+        "Prüfe zum Abschluss die Lernziele und wiederhole unsichere Themen im zugehörigen Infoblock."
+      ]
+    ],
+    "table": [
+      [
+        "Fehlerart",
+        "Fälle",
+        "Kosten je Fall"
+      ],
+      [
+        "Gerät defekt",
+        "9",
+        "120 €"
+      ],
+      [
+        "Software oder Lizenz fehlt",
+        "42",
+        "85 €"
+      ],
+      [
+        "Sonstiges",
+        "5",
+        "50 €"
+      ],
+      [
+        "Treiber oder Updates fehlen",
+        "12",
+        "30 €"
+      ],
+      [
+        "Übergabe verspätet",
+        "18",
+        "250 €"
+      ],
+      [
+        "Daten unvollständig",
+        "7",
+        "300 €"
+      ],
+      [
+        "Zubehör falsch oder fehlt",
+        "27",
+        "40 €"
+      ]
+    ]
   }
 ]

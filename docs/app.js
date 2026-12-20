@@ -72,7 +72,27 @@ function row(t) {
     const boxes = list.querySelectorAll('input');
     (boxes[index] || boxes[index - 1] || $('[aria-pressed=true]')).focus({preventScroll:true});
   };
-  detail.append(build('p', t.id + ' · ' + t.note),
+  detail.append(build('p', t.id + ' · ' + t.note));
+  if (t.steps) {
+    const steps = build('ul');
+    for (const [label, body] of t.steps) {
+      const step = build('li');
+      step.append(build('strong', label), document.createTextNode(body));
+      steps.append(step);
+    }
+    detail.append(steps);
+  }
+  if (t.table) {
+    const table = build('table');
+    table.append(build('caption', 'Ausgangsdaten'));
+    for (const [i, values] of t.table.entries()) {
+      const tr = build('tr');
+      for (const value of values) tr.append(build(i ? 'td' : 'th', value));
+      table.append(tr);
+    }
+    detail.append(table);
+  }
+  detail.append(
     link('Aufgabenordner', '/tree/main/aufgaben/' + t.id + '-' + t.slug),
     link('Hinweise lesen', '/issues?q=is%3Aissue+' + t.id + '+in%3Atitle'),
     link('Hinweis geben', '/issues/new?template=hinweis.yml&title=%5B' + t.id + '%5D%20'));
@@ -90,7 +110,8 @@ function render() {
   const tests = {all: () => true, todo: t => !done(t), done, question: t => t.open};
   const query = search.value.toLowerCase().trim().split(/\s+/);
   const result = tasks.filter(t => (!group.value || group.value === t.group) &&
-    query.every(q => [t.title, t.note, t.kind, t.date, t.group, t.id].join(' ').toLowerCase().includes(q)));
+    query.every(q => [t.title, t.note, t.kind, t.date, t.group, t.id,
+      ...(t.steps || []).flat(), ...(t.table || []).flat()].join(' ').toLowerCase().includes(q)));
   for (const btn of filters) {
     btn.setAttribute('aria-pressed', String(btn.dataset.filter === selection));
     btn.querySelector('b').textContent = result.filter(tests[btn.dataset.filter]).length;
